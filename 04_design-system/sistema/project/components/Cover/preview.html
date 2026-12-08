@@ -1,25 +1,25 @@
 <!-- @dsCard height=330 -->
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400..700&family=Instrument+Serif:ital@0;1&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500&display=swap">
 <style>
-  html,body{margin:0;background:var(--areia)}
-  .cv{position:relative;width:960px;height:330px;background:var(--areia);overflow:hidden}
+  html,body{margin:0;background:var(--areia-clara)}
+  .cv{position:relative;width:960px;height:330px;background:var(--areia-clara);overflow:hidden}
   .cv svg{position:absolute;inset:0}
-  .azul{fill:var(--azul)} .claro{fill:var(--azul-claro)} .verde{fill:var(--verde)} .rosa{fill:var(--rosa)}
-  .janela{fill:none;stroke:var(--areia);stroke-width:8px}
-  .nome{position:absolute;left:48px;bottom:48px;width:440px;color:var(--azul)}
-  .nome h1{margin:0;font:600 72px/.95 var(--font-sans);letter-spacing:-.03em}
+  .escuro{fill:var(--azul-escuro)} .verde{fill:var(--verde)} .areia{fill:var(--areia)} .rosa{fill:var(--rosa)}
+  .janela{fill:none;stroke:var(--verde);stroke-width:8px}
+  .nome{position:absolute;left:48px;bottom:48px;width:420px;color:var(--azul-escuro)}
+  .nome h1{margin:0;font:400 76px/.92 var(--font-sans);letter-spacing:-.5px}
   .nome p{margin:16px 0 0;font:400 14px/1.4 var(--font-sans);color:var(--texto-suave)}
 </style>
 <div class="cv">
   <svg width="960" height="330" viewBox="0 0 960 330" aria-hidden="true">
-    <!-- blocos: azul 288x330 (laje alta), azul-claro 192x192, verde 192x96, rosa 192x42 só como faixa de detalhe, na proporção 30, 20, 12 e 8 da paleta v6
-         arranjo: laje azul sangrando no topo e na base, faixas empilhadas ao lado como as cores do ensaio da Gaby: passaporte, mala, jaqueta e mapa
-         padrão: duas janelas de avião concêntricas em areia, cantos suaves do raio-1, porque o ícone novo é o G vazado dentro da janela
-         escalas: espaco-5 48px entre janelas, traço 8px (espaco-1), raio-1 24px multiplicado nos cantos -->
-    <rect class="azul" x="480" y="0" width="288" height="330"/>
-    <rect class="claro" x="768" y="0" width="192" height="192"/>
-    <rect class="verde" x="768" y="192" width="192" height="96"/>
-    <rect class="rosa" x="768" y="288" width="192" height="42"/>
+    <!-- blocos na proporção da D-072: azul-escuro 24, verde 14, areia 6 e rosa 4 sobre a base areia-clara 52
+         arranjo: laje azul escura sangrando no topo e na base, verde como painel de destaque ao lado, areia e uma faixa rosa
+         padrão: duas janelas de avião concêntricas em verde, porque o ícone é o G vazado dentro da janela e o verde é o destaque sobre o escuro
+         escalas: espaco-5 48px entre janelas, traço 8px (espaco-1) -->
+    <rect class="escuro" x="480" y="0" width="288" height="330"/>
+    <rect class="verde" x="768" y="0" width="192" height="206"/>
+    <rect class="areia" x="768" y="206" width="192" height="76"/>
+    <rect class="rosa" x="768" y="282" width="192" height="48"/>
     <rect class="janela" x="528" y="48" width="192" height="234" rx="72"/>
     <rect class="janela" x="576" y="96" width="96" height="138" rx="40"/>
   </svg>

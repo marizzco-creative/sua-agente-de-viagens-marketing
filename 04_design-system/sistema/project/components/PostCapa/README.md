@@ -1,8 +1,8 @@
 Post do feed e primeiro slide de carrossel, 1080 x 1350 px.
 
-- **Com foto**: foto da Gaby inteira com véu `azul-escuro` suave no alto e na base. No alto, à esquerda e dentro de `margem-post`: etiqueta `verde` com texto `azul`, `titulo-post` em `branco` com uma ou duas palavras em `destaque-post`, e `texto-post`. Na base: logo horizontal `areia` à esquerda, cerca de 300 px, e botão `branco` com texto `azul` à direita.
-- **Bloco azul claro**: fundo `azul-claro`, título e texto `azul`, etiqueta `azul` com texto `areia`, ícone `azul`.
-- **Bloco azul**: fundo `azul`, título e texto `areia`, etiqueta `rosa` com texto `azul`, ícone `verde` ou `areia`.
-- O bloco `verde` segue o azul claro: título, texto e ícone `azul`. Nunca bloco `rosa`.
-- O título inteiro numa cor só, inclusive a palavra em itálico.
+- **Com foto**: foto de viagem do grupo **Viagens**, ou da Gaby do grupo **Fotos**, com véu `azul-escuro` suave no alto e na base. No alto, à esquerda e dentro de `margem-post`: etiqueta `rosa` com texto `azul-escuro`, `titulo-post` em `branco` com a palavra de destaque em `verde`, e `texto-post`. Na base: logo horizontal `areia` à esquerda, cerca de 300 px, e botão `verde` com texto `azul-escuro` à direita.
+- **Bloco verde**: fundo `verde`, título e texto `azul-escuro`, etiqueta `rosa` com texto `azul-escuro`, ícone `azul`. A palavra de destaque fica na cor do título.
+- **Bloco azul escuro**: fundo `azul-escuro`, título e texto `areia-clara`, palavra de destaque `verde`, etiqueta `rosa` com texto `azul-escuro`, ícone `verde` ou `areia`.
+- Nunca bloco `azul-claro` grande nem bloco `rosa` inteiro; o rosa entra como etiqueta, selo ou faixa.
+- Inter Tight em tudo, título em peso 400, sem itálico.
 - O conteúdo fornece: rótulo, título com a palavra de destaque marcada, uma frase de apoio, o texto do botão e a foto.

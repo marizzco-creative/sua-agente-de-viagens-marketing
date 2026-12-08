@@ -11,6 +11,7 @@
  "sections": {},
  "groups": [
   "Logos",
+  "Viagens",
   "Fotos"
  ],
  "assetGroups": {
@@ -99,6 +100,42 @@
     }
    }
   },
+  "Viagens": {
+   "name": "Viagens",
+   "tile": "l",
+   "order": [
+    "topo-mirante.webp",
+    "deserto-4x4.webp",
+    "catamara.webp",
+    "praia-palmeiras.webp"
+   ],
+   "files": {
+    "topo-mirante.webp": {
+     "name": "topo-mirante.webp",
+     "blob": "9b0152b7abf40ff992c65376e87785a4",
+     "size": 125224,
+     "type": "image/webp"
+    },
+    "deserto-4x4.webp": {
+     "name": "deserto-4x4.webp",
+     "blob": "9f2e8c71d27cd884d02fde93e6cb744f",
+     "size": 110732,
+     "type": "image/webp"
+    },
+    "catamara.webp": {
+     "name": "catamara.webp",
+     "blob": "ac18720cec675bf25eed1d7802ede26d",
+     "size": 329270,
+     "type": "image/webp"
+    },
+    "praia-palmeiras.webp": {
+     "name": "praia-palmeiras.webp",
+     "blob": "e84c10797638c1961d37516a20e02eb3",
+     "size": 175222,
+     "type": "image/webp"
+    }
+   }
+  },
   "Fotos": {
    "name": "Fotos",
    "tile": "l",
@@ -157,8 +194,8 @@
  },
  "lastChange": {
   "by": "Lucas Venazzi",
-  "at": "2026-11-21T21:20:00Z",
+  "at": "2026-12-08T07:50:26Z",
   "via": "Claude Code",
-  "note": "Nome padronizado com o manual e a estratégia de conteúdo"
+  "note": "Escala de cantos da D-074: redondo nos botões, raio-p 2, raio 6, raio-g 14 nos cartões e raio-xg 24 nos painéis grandes"
  }
 }

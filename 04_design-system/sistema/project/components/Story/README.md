@@ -1,8 +1,8 @@
 Story e capa de Reels, 1080 x 1920 px.
 
 - Deixe `seguro-story-topo` e `seguro-story-base` sem texto nem logo: a interface do Instagram cobre essas faixas.
-- Fundo `areia`, `azul`, `azul-claro` ou foto da Gaby com véu `azul-escuro`.
-- Na área segura: ícone pequeno, etiqueta, `titulo-post` em até três linhas com uma palavra em `destaque-post`, e `texto-post` curto.
-- Sobre `areia`: ícone `azul` e etiqueta `verde` com texto `azul`. Sobre `azul`: ícone `verde`, `azul-claro` ou `areia` e etiqueta `areia` com texto `azul`.
+- Fundo `areia-clara`, `azul-escuro`, `verde` ou foto com véu `azul-escuro`. Prefira foto de viagem do grupo **Viagens** ou da Gaby do grupo **Fotos**.
+- Na área segura: ícone pequeno, etiqueta, `titulo-post` em até três linhas e `texto-post` curto.
+- Sobre `areia-clara`: ícone `azul`, etiqueta `rosa` com texto `azul-escuro`, palavra de destaque na cor do título. Sobre `azul-escuro` ou foto: ícone `verde` ou `areia`, etiqueta `verde` ou `rosa` com texto `azul-escuro`, palavra de destaque em `verde`.
 - Para chamada, use texto de ação no fim, como "Responde aqui que eu te ajudo", em vez de botão desenhado.
 - O conteúdo fornece: rótulo, título, frase curta.

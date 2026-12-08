@@ -1,4 +1,4 @@
-Sistema visual da **Gaby Mochi - Sua Agente de Viagens**: pacotes de viagem personalizados com aéreo, hotel, transfer e passeios, para casais e famílias que querem viajar com tudo resolvido. O que mais vende: resorts all inclusive e lua de mel no Caribe e no Nordeste. Use estas regras para criar posts, stories, carrosséis e telas do site sem sair da marca. A fonte de tudo é o manual de marca em slides, com a paleta que nasceu do ensaio de fotos da Gaby: o azul do passaporte, a mala azul clara, a jaqueta verde pastel e o rosa do mapa.
+Sistema visual da **Gaby Mochi - Sua Agente de Viagens**: pacotes de viagem personalizados com aéreo, hotel, transfer e passeios, para casais e famílias que querem viajar com tudo resolvido. O que mais vende: resorts all inclusive e lua de mel no Caribe e no Nordeste. Use estas regras para criar posts, stories, carrosséis e telas do site sem sair da marca. A fonte de tudo é o manual de marca em slides, com a paleta que nasceu do ensaio de fotos da Gaby: o azul do passaporte, a mala azul clara, a jaqueta verde pastel e o rosa do mapa. A direção visual atual é a da decisão D-072, de 2026-12-08: uma fonte só, o verde na frente e fotos com mais vida.
 
 ## Essência e voz
 
@@ -17,30 +17,32 @@ Sistema visual da **Gaby Mochi - Sua Agente de Viagens**: pacotes de viagem pers
 
 ## Cores
 
-- Cinco cores. Proporção no conjunto do feed: `azul` 30%, `areia` 30%, `azul-claro` 20%, `verde` 12%, `rosa` 8%.
-- O `azul`, o azul passaporte, lidera. É a cor da logo, dos títulos e dos textos.
-- `azul-claro` e `verde` fazem os fundos suaves e os blocos. O `verde` também é o destaque sobre o `azul`.
-- **O `rosa` é só detalhe**: botão pequeno, etiqueta, destaque pequeno. Nunca fundo de peça ou de bloco grande e nunca logo.
-- Pares de fundo e texto: `azul` sobre `areia`, `areia-clara`, `azul-claro`, `verde` e `rosa`; `areia` ou `branco` sobre `azul`; `verde` ou `azul-claro` sobre `azul`.
-- **Uma cor por texto**: o título inteiro numa cor só, inclusive a palavra em destaque.
+- As mesmas cinco cores, com papéis novos. Proporção de referência no conjunto: `areia-clara` 52%, `azul-escuro` 24%, `verde` 14%, `areia` 6% e `rosa` 4%.
+- O `azul` passaporte é a cor da logo. O `azul-escuro` faz as faixas escuras, o texto e o botão principal. Títulos e textos vão em `azul-escuro` ou `azul`.
+- **O `verde` é a cor de destaque**: a palavra do título sobre fundo escuro ou foto, o painel e o botão claro sobre o escuro.
+- **O `azul-claro` é só apoio**, em pouco espaço: um card pastel ou um detalhe. Não faz mais destaque nem fundo grande.
+- **O `rosa` ganha toques maiores**: selo, etiqueta de tipo de viagem, marcadores e até uma faixa inteira por página. Nunca logo rosa e nunca botão rosa grande.
+- Pares de fundo e texto: `azul-escuro` ou `azul` sobre `areia-clara`, `areia`, `verde`, `rosa` e `azul-claro`; `areia-clara`, `branco`, `verde` ou `rosa` sobre `azul-escuro` e `azul`.
+- **Uma cor por texto**: o título inteiro numa cor só. A única exceção é a palavra de destaque em `verde` sobre fundo escuro ou foto.
 - Nunca texto `rosa`, `verde` ou `azul-claro` sobre fundo claro.
-- No site o visual é mais neutro: fundo `areia-clara`, uma cor por vista, botões só `azul`, `branco` ou `whatsapp`. Nunca botão `rosa` no site.
+- No site o visual segue neutro: fundo `areia-clara`, uma cor por vista. Botões: `azul-escuro` para a ação principal, `branco` ou `verde` sobre o escuro e `whatsapp` só para conversar. Nunca botão `rosa` no site.
 
 ## Tipografia
 
-- **Instrument Sans** é a fonte única: títulos, textos, números, botões e rótulos. Gratuita, do Google Fonts. Nunca em itálico.
-- **Instrument Serif itálica** só em uma ou no máximo duas palavras no meio do título: "Viagem em *família* planejada para todos". É o único itálico da marca. Nunca em frase inteira, em texto corrido ou em número.
-- Post: `titulo-post` com a palavra em `destaque-post`, `rotulo-post` acima e `texto-post` abaixo.
-- Site: `titulo-site` com `destaque-site`, `etiqueta-site` acima.
+- **Inter Tight** é a fonte única fora da logo: títulos, textos, números, botões e rótulos. Gratuita, do Google Fonts. Sem serifa e sem itálico em lugar nenhum.
+- Títulos em peso 400, com espaçamento de letras de -0.5 px e entrelinha curta, entre 0.92 e 1.05. Ganham força pelo tamanho, não pelo peso.
+- Texto corrido em 400. O peso 500 fica só para botões, rótulos em caixa alta com espaçamento de .12em e destaques pequenos.
+- A palavra que antes ia em serifa itálica fica na mesma Inter Tight. Sobre fundo escuro ou foto, ela pode ganhar o `verde`. Sobre fundo claro, fica na cor do texto. Ex.: "Viagem em família planejada para todos".
+- Post: `rotulo-post` acima, `titulo-post` e `texto-post` abaixo.
+- Site: `etiqueta-site` acima, `titulo-topo` ou `titulo-site`, `destaque-site` para frase grande e `subtitulo-site` nos cards.
 - O nome GABY MOCHI é desenho dentro da logo. Nunca escreva o nome com fonte para imitar a logo.
-- Números sempre em Instrument Sans, nunca na serifada.
 
 ## Logo
 
 - Use só os arquivos do grupo **Logos**. Nunca redesenhe o símbolo nem refaça o nome com fonte.
 - O símbolo é o G de Gaby que vira rota, com o avião decolando no fim do traço. No ícone, o G aparece vazado dentro de um quadrado de cantos suaves, como a janela do avião, e mostra a cor do fundo.
-- Cor por fundo: `azul` sobre `areia`, `areia-clara`, `azul-claro` e `verde`; `areia` ou `branco` sobre `azul`, `azul-escuro` e área escura e calma da foto.
-- O ícone também existe em `azul-claro` e `verde`, só para usar sobre `azul`.
+- Cor por fundo: `azul` sobre `areia`, `areia-clara`, `azul-claro`, `verde` e `rosa`; `areia` ou `branco` sobre `azul`, `azul-escuro` e área escura e calma da foto.
+- O ícone também existe em `verde` e `azul-claro`, só para usar sobre `azul` ou `azul-escuro`. Prefira o `verde`.
 - **Nunca logo rosa.** Nunca logo clara sobre fundo claro.
 - Horizontal para site, e-mail e faixas; vertical para bag e capas; ícone para perfil, carimbo e canto de post.
 - Respiro em volta igual à altura das letras de GABY MOCHI. Mínimos: horizontal 320 px, vertical 240 px, ícone 24 px. Abaixo disso, só o ícone.
@@ -55,33 +57,45 @@ Sistema visual da **Gaby Mochi - Sua Agente de Viagens**: pacotes de viagem pers
 | Foto de perfil | 1080 x 1080 px, recorte redondo | ícone `areia` sobre círculo `azul` |
 
 - Texto alinhado à esquerda. No post com foto: rótulo, título e texto no alto; logo e botão na base.
-- Borda da arte com `raio-0`; cartões e fotos dentro dela com `raio-1`; botões e etiquetas com `raio-pilula`.
+- Cantos [decisão D-074]: quanto maior o elemento, maior o canto, e botão é sempre redondo. A borda da arte fica reta, com `raio-0`.
+
+| Token | Valor | Onde |
+|---|---|---|
+| `redondo` | 999 px | Botões, etiquetas, abas, campo de busca e pílulas |
+| `raio-p` | 2 px | Mosaico de fotos da Gaby |
+| `raio` | 6 px | Elementos pequenos: fotos pequenas dentro do texto, miniaturas, casas do letreiro e campos |
+| `raio-g` | 14 px | Todos os cartões: pacote, destino, post do blog, cartão de valor, cartão de partidas e cartões da curadoria |
+| `raio-xg` | 24 px | Painéis e banners grandes, de meia tela ou mais: formulário de orçamento, painel do celular em Como funciona, chamada final com foto, e capa de post e story quando a peça tem uma caixa grande |
+| `raio-circulo` | 50% | Foto de perfil, avatar e círculo do ícone |
+
 - Na grade do perfil, foto e bloco de cor se alternam.
 
 ## Fotografia
 
-- A Gaby no centro da foto. Use as fotos do ensaio dela, do grupo **Fotos**, e de clientes com autorização registrada.
-- Luz natural, cor suave, gente de verdade vivendo a viagem ou o trabalho de montar a viagem.
-- Texto sobre foto em `branco` ou `areia`, com véu `azul-escuro` suave atrás para dar leitura.
-- Evite piscina de resort vazia, montagem com vários destinos e foto de cliente sem autorização.
+- Mais escura, com mais cor e mais natureza. Paisagem grande com a pessoa pequena, gente vivendo e não posando, luz de fim de tarde.
+- O grupo **Viagens** traz quatro fotos de exemplo da direção, geradas na Magnific: casal no alto de uma pedra sobre uma baía, viajante no teto de um jipe num cânion, casal na rede de um catamarã e viajante numa praia de coqueiros. Não são clientes nem pacotes reais.
+- Para falar da Gaby e do atendimento, use as fotos do ensaio dela, do grupo **Fotos**. Fotos de clientes só com autorização registrada.
+- Texto sobre foto em `branco` ou `areia-clara`, com véu `azul-escuro` suave atrás para dar leitura; a palavra de destaque pode ir em `verde`.
+- Evite foto de catálogo de hotel, piscina vazia, céu azul estourado e montagem com vários destinos.
 
 ## Formas e elementos
 
 - **Formas orgânicas**: manchas de cor com contorno solto, uma cor por forma. Símbolo abstrato, nunca objeto literal: nada de avião, mala ou palmeira desenhados.
-- Frase com o ícone no meio, num círculo `azul`: "Aéreo, hospedagem, transfer `[ícone]` e passeios num só *lugar*."
-- Fotos redondas de clientes em fila, com o ícone `azul` num círculo `azul-claro` no fim.
-- Pílulas de serviço com borda `azul`: "Check-in passo a passo", "WhatsApp e telefone".
-- Etiqueta sobre foto: `verde` com texto `azul`, `azul` com texto `areia` ou, como detalhe, `rosa` com texto `azul`.
+- Frase com o ícone no meio, num círculo `azul-escuro`: "Aéreo, hospedagem, transfer `[ícone]` e passeios num só lugar."
+- Fotos redondas de clientes em fila, com o ícone `azul` num círculo `verde` no fim.
+- Pílulas de serviço com borda `azul-escuro`: "Check-in passo a passo", "WhatsApp e telefone".
+- Etiqueta de tipo de viagem em `rosa` com texto `azul-escuro`. Outras etiquetas: `verde` com texto `azul-escuro` ou contorno `linha`.
+- Uma faixa `rosa` por página pode marcar um selo ou um aviso curto.
 
 ## Peças prontas
 
-- **PostCapa**: capa de post ou primeiro slide de carrossel, com foto ou bloco de cor.
+- **PostCapa**: capa de post ou primeiro slide de carrossel, com foto ou bloco `verde` ou `azul-escuro`.
 - **PostLista**: slide de dicas ou passo a passo.
 - **Story**: story com rótulo, título e chamada.
 - **Botao** e **Rotulo**: chamadas e etiquetas.
-- **TopoSite**: topo do site com foto, etiqueta, título e botões.
+- **TopoSite**: topo do site com foto de viagem, etiqueta, título e botões.
 
 ## Pendência
 
-- Identidade aprovada com a Gaby em 2026-11-21 [decisão D-045].
+- Identidade aprovada com a Gaby em 2026-11-21 [decisão D-045]. Fonte, papel das cores e fotografia atualizados pela decisão D-072, de 2026-12-08. A escala de cantos é da decisão D-074, da mesma data, e substitui os cantos da D-072.
 - As fotos do grupo **Fotos** são do ensaio da Gaby. Fotos de clientes só entram com autorização registrada.

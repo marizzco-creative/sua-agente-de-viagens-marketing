@@ -1,18 +1,20 @@
 <!-- @dsCard group="Instagram" height=430 -->
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400..700&family=Instrument+Serif:ital@0;1&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500&display=swap">
 <style>
   html,body{margin:0;background:var(--areia-clara)}
-  body{font-family:var(--font-sans);color:var(--azul);padding:16px}
+  body{font-family:var(--font-sans);color:var(--azul-escuro);padding:16px}
   .linha-pecas{display:flex;gap:16px;flex-wrap:wrap;align-items:flex-start}
-  .cap{font:500 12px/1.3 var(--font-sans);color:var(--texto-suave);margin-top:8px}
-  .s{font-family:var(--font-serif);font-style:italic;font-weight:400;font-size:1.09em;letter-spacing:0}
-  /* arte de 1080 px mostrada a um terço: --k converte px da arte em px da tela */
+  .cap{font:400 12px/1.3 var(--font-sans);color:var(--texto-suave);margin-top:8px}
+  /* palavra de destaque: mesma Inter Tight; sobre fundo escuro ou foto ganha o verde */
+  .s{font:inherit}
+  .escuro .s{color:var(--verde)}
+  /* arte de 1080 px mostrada em escala: --k converte px da arte em px da tela */
   .arte{--k:.3333;position:relative;overflow:hidden;box-sizing:border-box;border-radius:var(--raio-0)}
-  .arte .t{font-weight:600;font-size:calc(88px*var(--k));line-height:1.04;letter-spacing:-.025em;margin:0}
+  .arte .t{font-weight:400;font-size:calc(88px*var(--k));line-height:1;letter-spacing:-.5px;margin:0}
   .arte .tx{font-weight:400;font-size:calc(33px*var(--k));line-height:1.45;margin:0}
-  .arte .r{font-weight:600;font-size:calc(34px*var(--k));line-height:1.2}
-  .arte .chip{align-self:flex-start;padding:calc(12px*var(--k)) calc(28px*var(--k));border-radius:var(--raio-pilula)}
-  .arte .b{display:inline-block;font-weight:600;font-size:calc(32px*var(--k));line-height:1;padding:calc(24px*var(--k)) calc(44px*var(--k));border-radius:var(--raio-pilula);white-space:nowrap}
+  .arte .r{font-weight:500;font-size:calc(28px*var(--k));line-height:1.2;letter-spacing:.12em;text-transform:uppercase}
+  .arte .chip{align-self:flex-start;padding:calc(12px*var(--k)) calc(26px*var(--k));border-radius:var(--redondo)}
+  .arte .b{display:inline-block;font-weight:500;font-size:calc(32px*var(--k));line-height:1;padding:calc(24px*var(--k)) calc(44px*var(--k));border-radius:var(--redondo);white-space:nowrap}
 </style>
 <style>
   .capa{--k:.27;width:292px;height:365px;display:flex;flex-direction:column;justify-content:space-between;padding:calc(80px*var(--k))}
@@ -25,12 +27,12 @@
   .capa .ic{width:calc(96px*var(--k));height:auto}
 </style>
 <div class="linha-pecas">
-<div><div class="arte capa" style="background:var(--azul);color:var(--branco)"><img class="ft" src="/_blob/8919c0944c0621e130a1ff77ea61c36b" alt="" style="object-position:50% 40%"><div class="veu"></div>
-    <div class="tp"><span class="r chip" style="background:var(--verde);color:var(--azul)">Roteiros sob medida</span><p class="t">Viagens personalizadas, do jeito que você <span class="s">sonhou.</span></p><p class="tx">Me conta o que vocês amam e eu desenho o roteiro.</p></div>
-    <div class="base"><img class="lg" src="/_blob/8b67d859362283bbad5f3fc0109b0546" alt="Gaby Mochi"><span class="b" style="background:var(--branco);color:var(--azul)">Fale com a Gaby</span></div></div><div class="cap">Com foto</div></div><div><div class="arte capa" style="background:var(--azul-claro);color:var(--azul)">
-    <div class="tp"><span class="r chip" style="background:var(--azul);color:var(--areia)">Resorts all inclusive</span><p class="t">Tudo incluso, <span class="s">sem susto</span> na volta.</p><p class="tx">Aéreo, hotel, transfer e passeios num só lugar.</p></div>
-    <div class="base"><img class="ic" src="/_blob/8527728fc012c7173848d6af409fc047" alt="Gaby Mochi"></div></div><div class="cap">Bloco azul claro</div></div><div><div class="arte capa" style="background:var(--azul);color:var(--areia)">
-    <div class="tp"><span class="r chip" style="background:var(--rosa);color:var(--azul)">Viagem em família</span><p class="t">Férias em <span class="s">família</span> sem preocupação.</p><p class="tx">Do primeiro orçamento até a volta para casa.</p></div>
-    <div class="base"><img class="ic" src="/_blob/5a324f6fe2489560f34129a22a5e8fc3" alt="Gaby Mochi"></div></div><div class="cap">Bloco azul</div></div>
+<div><div class="arte capa escuro" style="background:var(--azul-escuro);color:var(--branco)"><img class="ft" src="/_blob/9b0152b7abf40ff992c65376e87785a4" alt="Casal no alto de uma pedra sobre uma baía" style="object-position:50% 50%"><div class="veu"></div>
+    <div class="tp"><span class="r chip" style="background:var(--rosa);color:var(--azul-escuro)">Roteiros sob medida</span><p class="t">Viagens personalizadas, do jeito que você <span class="s">sonhou.</span></p><p class="tx">Me conta o que vocês amam e eu desenho o roteiro.</p></div>
+    <div class="base"><img class="lg" src="/_blob/8b67d859362283bbad5f3fc0109b0546" alt="Gaby Mochi"><span class="b" style="background:var(--verde);color:var(--azul-escuro)">Fale com a Gaby</span></div></div><div class="cap">Com foto</div></div><div><div class="arte capa" style="background:var(--verde);color:var(--azul-escuro)">
+    <div class="tp"><span class="r chip" style="background:var(--rosa);color:var(--azul-escuro)">Resorts all inclusive</span><p class="t">Tudo incluso, <span class="s">sem susto</span> na volta.</p><p class="tx">Aéreo, hotel, transfer e passeios num só lugar.</p></div>
+    <div class="base"><img class="ic" src="/_blob/8527728fc012c7173848d6af409fc047" alt="Gaby Mochi"></div></div><div class="cap">Bloco verde</div></div><div><div class="arte capa escuro" style="background:var(--azul-escuro);color:var(--areia-clara)">
+    <div class="tp"><span class="r chip" style="background:var(--rosa);color:var(--azul-escuro)">Viagem em família</span><p class="t">Férias em <span class="s">família</span> sem preocupação.</p><p class="tx">Do primeiro orçamento até a volta para casa.</p></div>
+    <div class="base"><img class="ic" src="/_blob/5a324f6fe2489560f34129a22a5e8fc3" alt="Gaby Mochi"></div></div><div class="cap">Bloco azul escuro</div></div>
 </div>
 <script></script>

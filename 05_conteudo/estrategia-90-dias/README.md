@@ -16,7 +16,7 @@ Apresentação visual: https://claude.ai/artifact/KKZ9sH83nmFPoQZXdGmxGW
 
 ## Como ler as ideias
 
-- Palavras entre asteriscos vão em Instrument Serif itálica [decisão D-039].
+- Palavras entre asteriscos ganham destaque na mesma Inter Tight, em verde pastel sobre foto ou fundo escuro [decisão D-072].
 - `[a Gaby conta]` e `[a Gaby preenche]` marcam dado que só ela pode dar.
 - `[com autorização]` marca ideia com cliente, parceiro, amiga ou familiar.
 

@@ -58,7 +58,7 @@ Cada território tem base no que ela contou ou no que foi visto no perfil. Detal
 
 ## 4. Lógica dos ganchos
 
-O gancho é a primeira frase do vídeo ou do primeiro slide. Primeira pessoa, uma ideia só, curiosidade ou tensão. Uma ou duas palavras entre asteriscos vão em Instrument Serif itálica [decisão D-039].
+O gancho é a primeira frase do vídeo ou do primeiro slide. Primeira pessoa, uma ideia só, curiosidade ou tensão. Uma ou duas palavras entre asteriscos ganham destaque na mesma Inter Tight: verde pastel sobre foto ou fundo escuro [decisão D-072].
 
 | Modelo | Como funciona | Exemplo |
 |---|---|---|
