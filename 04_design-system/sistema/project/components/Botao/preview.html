@@ -1,0 +1,33 @@
+<!-- @dsCard group="Ações" height=260 -->
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400..700&family=Instrument+Serif:ital@0;1&display=swap">
+<style>
+  html,body{margin:0;background:var(--areia-clara)}
+  body{font-family:var(--font-sans);color:var(--azul);padding:16px}
+  .linha-pecas{display:flex;gap:16px;flex-wrap:wrap;align-items:flex-start}
+  .cap{font:500 12px/1.3 var(--font-sans);color:var(--texto-suave);margin-top:8px}
+  .s{font-family:var(--font-serif);font-style:italic;font-weight:400;font-size:1.09em;letter-spacing:0}
+  /* arte de 1080 px mostrada a um terço: --k converte px da arte em px da tela */
+  .arte{--k:.3333;position:relative;overflow:hidden;box-sizing:border-box;border-radius:var(--raio-0)}
+  .arte .t{font-weight:600;font-size:calc(88px*var(--k));line-height:1.04;letter-spacing:-.025em;margin:0}
+  .arte .tx{font-weight:400;font-size:calc(33px*var(--k));line-height:1.45;margin:0}
+  .arte .r{font-weight:600;font-size:calc(34px*var(--k));line-height:1.2}
+  .arte .chip{align-self:flex-start;padding:calc(12px*var(--k)) calc(28px*var(--k));border-radius:var(--raio-pilula)}
+  .arte .b{display:inline-block;font-weight:600;font-size:calc(32px*var(--k));line-height:1;padding:calc(24px*var(--k)) calc(44px*var(--k));border-radius:var(--raio-pilula);white-space:nowrap}
+</style>
+<style>
+  .bt{font:500 16px/1 var(--font-sans);height:48px;padding:0 22px;border-radius:var(--raio-pilula);border:1px solid transparent;display:inline-flex;align-items:center;gap:10px;white-space:nowrap}
+  .p{background:var(--azul);color:var(--branco)}
+  .w{background:var(--branco);color:var(--azul)}
+  .z{background:var(--whatsapp);color:var(--branco)}
+  .c{border-color:var(--linha);color:var(--azul)}
+  .v{background:#ffffff1f;border-color:#ffffff33;color:var(--branco)}
+  .rs{background:var(--rosa);color:var(--azul);height:36px;font-size:14px;font-weight:600;padding:0 16px}
+  .fundo{padding:16px;display:inline-flex;gap:12px;align-items:center;border-radius:var(--raio-1)}
+</style>
+<div class="linha-pecas">
+  <div><div class="fundo" style="background:var(--areia-clara);border:1px solid var(--linha)"><span class="bt p">Solicitar orçamento</span><span class="bt c">Ver pacotes</span></div><div class="cap">Principal e contorno</div></div>
+  <div><div class="fundo" style="background:var(--areia-clara);border:1px solid var(--linha)"><span class="bt z"><svg width="18" height="18" viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3C9 3 3.5 8.4 3.5 15.2c0 2.4.7 4.6 1.9 6.5L4 29l7.5-1.9c1.4.7 3 1.1 4.5 1.1 7 0 12.5-5.4 12.5-12.2S23 3 16 3z" fill="none" stroke="currentColor" stroke-width="2.6"/></svg>Falar no WhatsApp</span></div><div class="cap">WhatsApp</div></div>
+  <div><div class="fundo" style="background:var(--azul)"><span class="bt w">Ver pacotes</span><span class="bt v">Cotar no WhatsApp</span></div><div class="cap">Sobre foto ou azul</div></div>
+  <div><div class="fundo" style="background:var(--areia)"><span class="bt rs">Fale com a Gaby</span></div><div class="cap">Detalhe rosa, só em post e story</div></div>
+</div>
+<script></script>

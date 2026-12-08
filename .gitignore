@@ -1,0 +1,21 @@
+# Segredos
+.env
+.env.*
+!.env.example
+
+# Sistema e ferramentas
+.DS_Store
+Thumbs.db
+desktop.ini
+node_modules/
+.pnpm-store/
+.venv/
+venv/
+__pycache__/
+
+
+# Vídeos e arquivos pesados ficam no Drive
+*.mp4
+*.mov
+*.wav
+

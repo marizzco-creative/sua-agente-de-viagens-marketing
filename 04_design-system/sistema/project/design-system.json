@@ -1,0 +1,164 @@
+{
+ "v": 3,
+ "layout": "files",
+ "createdOnFiles": {
+  "v": 1,
+  "at": "2026-11-08T11:38:07Z"
+ },
+ "title": "Gaby Mochi - Sua Agente de Viagens - Design System",
+ "namespace": "GabyMochi",
+ "libraries": [],
+ "sections": {},
+ "groups": [
+  "Logos",
+  "Fotos"
+ ],
+ "assetGroups": {
+  "Logos": {
+   "name": "Logos",
+   "tile": "l",
+   "order": [
+    "logo-horizontal-azul.svg",
+    "logo-horizontal-areia.svg",
+    "logo-horizontal-branco.svg",
+    "logo-vertical-azul.svg",
+    "logo-vertical-areia.svg",
+    "logo-vertical-branco.svg",
+    "logo-icone-azul.svg",
+    "logo-icone-areia.svg",
+    "logo-icone-branco.svg",
+    "logo-icone-azulclaro.svg",
+    "logo-icone-verde.svg"
+   ],
+   "files": {
+    "logo-horizontal-azul.svg": {
+     "name": "logo-horizontal-azul.svg",
+     "blob": "168cee40c719354a6a5439d5f05935fe",
+     "size": 15344,
+     "type": "image/svg+xml"
+    },
+    "logo-horizontal-areia.svg": {
+     "name": "logo-horizontal-areia.svg",
+     "blob": "8b67d859362283bbad5f3fc0109b0546",
+     "size": 15344,
+     "type": "image/svg+xml"
+    },
+    "logo-horizontal-branco.svg": {
+     "name": "logo-horizontal-branco.svg",
+     "blob": "0802a607bef7c6837fbaaa6b35dea5bf",
+     "size": 15344,
+     "type": "image/svg+xml"
+    },
+    "logo-vertical-azul.svg": {
+     "name": "logo-vertical-azul.svg",
+     "blob": "fbeb8c67a27cfb762ae30adc61a61a90",
+     "size": 15408,
+     "type": "image/svg+xml"
+    },
+    "logo-vertical-areia.svg": {
+     "name": "logo-vertical-areia.svg",
+     "blob": "8a11184a8241a8c9edc22e709f317961",
+     "size": 15408,
+     "type": "image/svg+xml"
+    },
+    "logo-vertical-branco.svg": {
+     "name": "logo-vertical-branco.svg",
+     "blob": "19433c9e0d86069be3c6807d545944fc",
+     "size": 15408,
+     "type": "image/svg+xml"
+    },
+    "logo-icone-azul.svg": {
+     "name": "logo-icone-azul.svg",
+     "blob": "8527728fc012c7173848d6af409fc047",
+     "size": 2978,
+     "type": "image/svg+xml"
+    },
+    "logo-icone-areia.svg": {
+     "name": "logo-icone-areia.svg",
+     "blob": "e663203b13ba64fc2370ffbe198d8875",
+     "size": 2978,
+     "type": "image/svg+xml"
+    },
+    "logo-icone-branco.svg": {
+     "name": "logo-icone-branco.svg",
+     "blob": "7249ef92f90fdf86980794cc6eaddc48",
+     "size": 2978,
+     "type": "image/svg+xml"
+    },
+    "logo-icone-azulclaro.svg": {
+     "name": "logo-icone-azulclaro.svg",
+     "blob": "7994edacd6a401ec94a1d9f8e7cf5f78",
+     "size": 2978,
+     "type": "image/svg+xml"
+    },
+    "logo-icone-verde.svg": {
+     "name": "logo-icone-verde.svg",
+     "blob": "5a324f6fe2489560f34129a22a5e8fc3",
+     "size": 2978,
+     "type": "image/svg+xml"
+    }
+   }
+  },
+  "Fotos": {
+   "name": "Fotos",
+   "tile": "l",
+   "order": [
+    "foto-gaby-retrato-mapa.webp",
+    "foto-gaby-passaportes.webp",
+    "foto-gaby-notebook.webp",
+    "foto-gaby-globo.webp",
+    "foto-gaby-mesa.webp",
+    "foto-gaby-mapa-aberto.webp"
+   ],
+   "files": {
+    "foto-gaby-retrato-mapa.webp": {
+     "name": "foto-gaby-retrato-mapa.webp",
+     "blob": "fb4a854fb7025a789b2fe13437a4c831",
+     "size": 340096,
+     "type": "image/webp"
+    },
+    "foto-gaby-passaportes.webp": {
+     "name": "foto-gaby-passaportes.webp",
+     "blob": "8919c0944c0621e130a1ff77ea61c36b",
+     "size": 190704,
+     "type": "image/webp"
+    },
+    "foto-gaby-notebook.webp": {
+     "name": "foto-gaby-notebook.webp",
+     "blob": "29b2f53d057dba5aa5d9a6705073192b",
+     "size": 229446,
+     "type": "image/webp"
+    },
+    "foto-gaby-globo.webp": {
+     "name": "foto-gaby-globo.webp",
+     "blob": "b3612952a848078d64a213e8fecf2bda",
+     "size": 141414,
+     "type": "image/webp"
+    },
+    "foto-gaby-mesa.webp": {
+     "name": "foto-gaby-mesa.webp",
+     "blob": "5416d6f76c396f27f618051bac73dd92",
+     "size": 533816,
+     "type": "image/webp"
+    },
+    "foto-gaby-mapa-aberto.webp": {
+     "name": "foto-gaby-mapa-aberto.webp",
+     "blob": "d2a66de2fddcbfe0347fb16878f1ed01",
+     "size": 67418,
+     "type": "image/webp"
+    }
+   }
+  }
+ },
+ "blobs": {},
+ "docs": {
+  "readme": "project/README.md",
+  "sections": []
+ },
+ "lastChange": {
+  "by": "Lucas Venazzi",
+  "at": "2026-11-21T21:20:00Z",
+  "via": "Claude Code",
+  "note": "Nome padronizado com o manual e a estratégia de conteúdo"
+ }
+}

@@ -1,0 +1,23 @@
+# Claude da Gaby · projetos e skills
+
+- Data: 2026-12-08
+- Fonte: direção de Lucas Venazzi [decisões D-068 e D-071]
+- Status: em construção
+
+## Resumo em 5 linhas
+
+1. A Gaby trabalha pela conta dela no Claude, organizada em projetos por área.
+2. Cada projeto terá uma pasta aqui, com as instruções e a lista de arquivos de conhecimento.
+3. As skills ficam em `skills/`, uma pasta por skill, prontas para instalar na conta dela.
+4. Os arquivos de conhecimento saem das pastas de marca e conteúdo, sem cópia duplicada.
+5. Lucas atualiza este material e reinstala na conta da Gaby nas revisões periódicas.
+
+## Projetos previstos [recomendação]
+
+| Projeto | Para que serve |
+|---|---|
+| Pacotes e site | A Gaby envia o PDF do orçamento e o pacote entra como rascunho no painel |
+| Conteúdo | Planejamento do dia, da semana e do mês e legendas para os dois perfis |
+| Design | Artes seguindo o design system |
+
+O projeto Comercial fica para depois [decisão D-070].
