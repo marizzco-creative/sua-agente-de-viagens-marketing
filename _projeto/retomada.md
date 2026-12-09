@@ -27,7 +27,7 @@
 |---|---|
 | Código do site e do painel | `Desktop/sua-agente-de-viagens-apps/`, com `apps/site`, `apps/painel` e `compartilhado` |
 | Decisões numeradas | `decisoes.md`, na raiz deste repositório, próxima livre D-094 |
-| Diário da sessão | `_projeto/rodadas/2026-12-09_rodada-48.md`, neste repositório. As rodadas 1 a 43 ficam no repositório arquivado |
+| Diário da sessão | `_projeto/rodadas/2026-12-09_rodada-49.md`, neste repositório. As rodadas 1 a 43 ficam no repositório arquivado |
 | Plano e etapas | `_projeto/plano.md`, neste repositório |
 | Portas | Site 4100 e painel 4101, pelo `.claude/launch.json` da pasta `sua-agente-de-viagens`; leitor da Orinter na 4102, pelo Docker [decisão D-067] |
 
@@ -39,7 +39,7 @@
 | Git | Apps e marketing enviados ao GitHub em 09/12 pela conta `marizzco`; a fase 3 também foi enviada em 09/12. O repositório `sua-agente-de-viagens` está arquivado no GitHub e não recebe mais envios [decisão D-069] |
 | Ordem até o lançamento | VPS, teste do conector pela conta de Lucas, fase 4 e galeria; depois skills e projetos da Gaby e templates com a skill de Design; então validação com a Gaby. Instagram no dia do lançamento [decisão D-093] |
 | Skills da Gaby | Lucas lembra de App Manager, Social Content, Sales e uma quarta. O registrado é: projetos Pacotes e site, Conteúdo e Design, com Comercial adiado [decisão D-070], em `claude/README.md`; skills do conector Painel da Gaby, Pacote da Orinter, Post do blog e Ajuste de texto do site [decisão D-089]. Confirmar nomes e se Sales volta |
-| VPS e domínio | VPS contratada, falta configurar; domínio com acesso de Lucas. A Gaby valida depois do teste de Lucas em produção [decisão D-092] |
+| VPS e domínio | [observado] VPS 189.12.108.175 configurada em 09/12, com tudo rodando em `/opt/gaby`; entrada pela chave `~/.ssh/gaby_vps` como root. Falta o DNS no Registro.br e ligar o porteiro com https. Detalhes na rodada 49 |
 
 ## Cuidados que economizam tempo
 

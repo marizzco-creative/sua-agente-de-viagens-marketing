@@ -23,5 +23,6 @@
 | `rodadas/2026-12-08_rodada-46.md` | Desenho do conector do app e das skills da Gaby, e fase 1 |
 | `rodadas/2026-12-09_rodada-47.md` | Fase 2 do conector, o leitor da Orinter |
 | `rodadas/2026-12-09_rodada-48.md` | Fase 3 do conector, o pacote completo a partir da Orinter |
+| `rodadas/2026-12-09_rodada-49.md` | VPS da Gaby configurada, com site e painel rodando |
 
 Ao criar uma rodada, acrescente uma linha nesta lista.
