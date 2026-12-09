@@ -26,7 +26,7 @@
 | O quê | Onde |
 |---|---|
 | Código do site e do painel | `Desktop/sua-agente-de-viagens-apps/`, com `apps/site`, `apps/painel` e `compartilhado` |
-| Decisões numeradas | `decisoes.md`, na raiz deste repositório, próxima livre D-093 |
+| Decisões numeradas | `decisoes.md`, na raiz deste repositório, próxima livre D-094 |
 | Diário da sessão | `_projeto/rodadas/2026-12-09_rodada-48.md`, neste repositório. As rodadas 1 a 43 ficam no repositório arquivado |
 | Plano e etapas | `_projeto/plano.md`, neste repositório |
 | Portas | Site 4100 e painel 4101, pelo `.claude/launch.json` da pasta `sua-agente-de-viagens`; leitor da Orinter na 4102, pelo Docker [decisão D-067] |
@@ -35,10 +35,10 @@
 
 | Item | Situação |
 |---|---|
-| Título do topo | [observado] No banco e no conteúdo inicial está Pacotes de viagem feitos sob medida para você, desde 08/12; a retomada antiga dizia Sua viagem dos sonhos. Lucas confirma |
 | Galeria de fotos do hotel | O +N fotos do mosaico ainda não abre galeria. Lucas pediu para construir |
-| Texto das boas-vindas | Proposta nova aplicada no banco local, logo abaixo do topo, aguarda Lucas |
 | Git | Apps e marketing enviados ao GitHub em 09/12 pela conta `marizzco`; a fase 3 também foi enviada em 09/12. O repositório `sua-agente-de-viagens` está arquivado no GitHub e não recebe mais envios [decisão D-069] |
+| Ordem até o lançamento | VPS, teste do conector pela conta de Lucas, fase 4 e galeria; depois skills e projetos da Gaby e templates com a skill de Design; então validação com a Gaby. Instagram no dia do lançamento [decisão D-093] |
+| Skills da Gaby | Lucas lembra de App Manager, Social Content, Sales e uma quarta. O registrado é: projetos Pacotes e site, Conteúdo e Design, com Comercial adiado [decisão D-070], em `claude/README.md`; skills do conector Painel da Gaby, Pacote da Orinter, Post do blog e Ajuste de texto do site [decisão D-089]. Confirmar nomes e se Sales volta |
 | VPS e domínio | VPS contratada, falta configurar; domínio com acesso de Lucas. A Gaby valida depois do teste de Lucas em produção [decisão D-092] |
 
 ## Cuidados que economizam tempo

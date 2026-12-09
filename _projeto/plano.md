@@ -10,7 +10,7 @@
 2. O que gera resultado é posicionamento, papel de cada perfil, direção de conteúdo e captação; o projeto entrega os dois.
 3. Marca, manual e design system foram aprovados com a Gaby em 2026-11-21 [decisão D-045].
 4. O site e o painel estão prontos no computador local; o conector do Claude está nas fases 1 a 3 de 4.
-5. Faltam a VPS, a fase 4 do conector, a validação com a Gaby e, depois do site, templates e perfis do Instagram [decisão D-092].
+5. Faltam a VPS, a fase 4 do conector e a galeria; depois skills, projetos e templates da Gaby; então a validação com ela. Instagram no lançamento [decisão D-093].
 
 ## Etapas
 
@@ -20,8 +20,8 @@
 | 2 | Identidade visual | Aprovada com a Gaby em 2026-11-21 [decisão D-045]: logo nova com kit, paleta de cinco cores, Instrument Sans e Instrument Serif [decisão D-046] | `03_marca/` |
 | 3 | Manual de marca | Aprovado [decisão D-045]: 60 slides em https://claude.ai/artifact/DcnErJLRNMhHLMytBwX6u7 | `03_marca/manual/` |
 | 4 | Design system | Versão 5 em https://claude.ai/artifact/W8ndwuYLU3cBLmnWmiJ7nK, segue o manual [decisões D-043 e D-045] | `04_design-system/` |
-| 5 | Templates de post | Direção de conteúdo aprovada [decisão D-045]; templates novos a fazer a partir do design system | `05_conteudo/` |
-| 6 | Otimização dos perfis | Não iniciada; bios e destaques precisam estar prontos antes do primeiro post | `06_instagram/` |
+| 5 | Templates de post | Direção de conteúdo aprovada [decisão D-045]; templates novos com a skill de Design, depois do site e antes da validação com a Gaby [decisão D-093] | `05_conteudo/` |
+| 6 | Otimização dos perfis | Fica para o dia do lançamento da marca [decisão D-093] | `06_instagram/` |
 | 7 | Website | Ver a tabela abaixo | `sua-agente-de-viagens-apps` |
 
 ## Website
