@@ -10,7 +10,7 @@
 2. O que gera resultado é posicionamento, papel de cada perfil, direção de conteúdo e captação; o projeto entrega os dois.
 3. Marca, manual e design system foram aprovados com a Gaby em 2026-11-21 [decisão D-045].
 4. O site e o painel estão prontos no computador local, e as quatro fases do conector do Claude também.
-5. Faltam o https da VPS e o teste do conector em produção; depois skills, projetos e templates da Gaby; então a validação com ela. Instagram no lançamento [decisão D-093].
+5. Skills Gestão do App, Conteúdo Social e Design prontas; faltam instalar e testar as duas novas, desenhar os 10 templates, montar os projetos da Gaby e validar com ela. Instagram no lançamento [decisão D-093].
 
 ## Etapas
 
@@ -20,7 +20,7 @@
 | 2 | Identidade visual | Aprovada com a Gaby em 2026-11-21 [decisão D-045]: logo nova com kit, paleta de cinco cores, Instrument Sans e Instrument Serif [decisão D-046] | `03_marca/` |
 | 3 | Manual de marca | Aprovado [decisão D-045]: 60 slides em https://claude.ai/artifact/DcnErJLRNMhHLMytBwX6u7 | `03_marca/manual/` |
 | 4 | Design system | Versão 5 em https://claude.ai/artifact/W8ndwuYLU3cBLmnWmiJ7nK, segue o manual [decisões D-043 e D-045] | `04_design-system/` |
-| 5 | Templates de post | Direção de conteúdo aprovada [decisão D-045]; templates novos com a skill de Design, depois do site e antes da validação com a Gaby [decisão D-093] | `05_conteudo/` |
+| 5 | Templates de post | Direção de conteúdo aprovada [decisão D-045]; 10 templates definidos na skill Design [decisão D-096]; falta desenhar, antes da validação com a Gaby [decisão D-093] | `05_conteudo/` |
 | 6 | Otimização dos perfis | Fica para o dia do lançamento da marca [decisão D-093] | `06_instagram/` |
 | 7 | Website | Ver a tabela abaixo | `sua-agente-de-viagens-apps` |
 
@@ -31,7 +31,7 @@
 | Site e painel | Aprovados [decisão D-045] e revisados tela a tela até 08/12 [decisões D-076 a D-088]; rodam no computador local, site na 4100 e painel na 4101 [decisão D-067] |
 | Pacotes | Publicado ou Inativo, sem rascunho [decisão D-075]; Noronha, Ushuaia e Canadá vindos da Orinter [decisão D-087] |
 | Conector do Claude | Desenho aprovado [decisão D-089]. Fases 1 a 4 prontas em 09/12. Testado em produção pela conta de Lucas em 09/12, com Noronha e Ushuaia criados pelo orçamento [decisão D-095] |
-| Para ir ao ar | Site e painel no ar na VPS desde 09/12. Faltam as skills de Conteúdo Social e Design, os templates de post, o usuário e a chave da Gaby e a validação com ela [decisão D-093] |
+| Para ir ao ar | Site e painel no ar na VPS desde 09/12. Faltam testar as skills Conteúdo Social e Design, desenhar os templates de post, o usuário e a chave da Gaby e a validação com ela [decisão D-093] |
 
 ## Ferramentas definidas
 

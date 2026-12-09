@@ -1,24 +1,25 @@
 # Retomada da próxima conversa
 
 - Data: 2026-12-09
-- Fonte: sessão de teste do conector e da skill Gestão do App, rodada 50
+- Fonte: sessão das skills Conteúdo Social e Design, rodada 51
 - Status: ativo, substituir a cada fim de leva
 
 ## Resumo em 5 linhas
 
 1. [observado] Site e painel no ar com https em suaagentedeviagens.com.br e painel.suaagentedeviagens.com.br/admin.
-2. [observado] O conector foi testado em produção pela conta de Lucas, com o nome Sua Agente de Viagens - MCP App Manager [decisão D-095].
-3. [observado] Guia de tom de voz pronto em `02_estrategia/tom-de-voz.md`; skill Gestão do App pronta em `claude/skills/gestao-do-app/` e instalada no Claude de Lucas.
-4. [observado] Noronha e Ushuaia do site agora são os pacotes 29 e 30, criados pelo orçamento; os antigos 21 e 22 estão Inativos.
-5. [decisão D-094] Próximas skills: Conteúdo Social, depois Design com os templates de post. Vendas só depois da validação com a Gaby.
+2. [observado] Skill Gestão do App instalada e testada no Claude de Lucas, com o conector Sua Agente de Viagens - MCP App Manager [decisão D-095].
+3. [observado] Skills Conteúdo Social e Design escritas e empacotadas em `claude/skills/_zips/`; falta Lucas instalar e testar [decisão D-096].
+4. [decisão D-096] Dez templates de post definidos dentro da skill Design; falta desenhar cada um no Claude Design.
+5. [decisão D-094] Vendas só depois da validação com a Gaby.
 
-## Próxima conversa: skills Conteúdo Social e Design
+## Próxima conversa: teste das skills e desenho dos templates
 
-- Ler `claude/proposta-de-skills.md`, `02_estrategia/tom-de-voz.md` e a skill pronta `claude/skills/gestao-do-app/SKILL.md` como modelo de formato.
-- Conteúdo Social: base em `02_estrategia/arquitetura-de-marca.md`, `05_conteudo/estrategia-90-dias/` e `06_instagram/`. Não publica nem agenda [decisão D-071].
-- Design: base em `03_marca/` e `04_design-system/`. Os templates de post nascem dela [decisão D-093]; as artes saem no Claude Design.
-- [observado em 09/12] A skill vale para a conta inteira, não por projeto. O tom de voz entra dentro do zip de cada skill pelo `claude/skills/empacotar.py`; a fonte única segue em `02_estrategia/`.
-- Para instalar: `python claude/skills/empacotar.py NOME`, depois Personalizar > Skills > Adicionar > Enviar skill no Claude. Os zips ficam em `claude/skills/_zips/`, fora do Git.
+- Ver o resultado do teste de Lucas com as duas skills e corrigir o que ele apontar, como na rodada 50.
+- [hipótese] Conferir se a skill Design abre dentro do Claude Design ou só no chat.
+- Desenhar os 10 templates com a skill Design. Decidir se viram peças novas no design system publicado, https://claude.ai/artifact/W8ndwuYLU3cBLmnWmiJ7nK, ou ficam só no Claude Design.
+- [recomendação] Tirar do design system publicado as fotos da Magnific do grupo Viagens e a frase "Você só aproveita, o resto é comigo" dos exemplos [decisão D-096].
+- Depois: projetos Pacotes e site, Conteúdo e Design na conta da Gaby, usuário e chave dela no painel e a validação.
+- Para empacotar: `python claude/skills/empacotar.py NOME`. Arquivos extras de cada skill ficam na lista EXTRAS do script.
 
 ## Onde está cada coisa
 
@@ -26,8 +27,8 @@
 |---|---|
 | Código do site, do painel e do leitor | `Desktop/sua-agente-de-viagens-apps/`, último commit 11eaae1 |
 | Skills da Gaby | `claude/skills/`, neste repositório |
-| Decisões numeradas | `decisoes.md`, próxima livre D-096 |
-| Diário da sessão | `_projeto/rodadas/2026-12-09_rodada-50.md` |
+| Decisões numeradas | `decisoes.md`, próxima livre D-097 |
+| Diário da sessão | `_projeto/rodadas/2026-12-09_rodada-51.md` |
 | Plano e etapas | `_projeto/plano.md` |
 
 ## Pendências
@@ -40,7 +41,7 @@
 | Endereço do painel | Sem /admin mostra erro 404; recomendação de levar para o /admin |
 | Gaby | Usuário e chave dela no painel de produção antes da validação [decisão D-092] |
 | Cópia fora da VPS | Cloudflare R2 segue em aberto |
-| Git do marketing | Commit local da rodada 50; envio ao GitHub quando Lucas pedir |
+| Git do marketing | Commits locais das rodadas 50 e 51; envio ao GitHub quando Lucas pedir |
 
 ## Cuidados que economizam tempo
 

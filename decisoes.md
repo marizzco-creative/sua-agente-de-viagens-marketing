@@ -9,7 +9,7 @@
 1. Só entram aqui as decisões que valem hoje. As substituídas ficam no repositório arquivado.
 2. Os números D-000 são os mesmos do registro original, para dar para rastrear.
 3. A marca foi fechada com a Gaby em 2026-11-21 [decisão D-045]. Tudo parte dela.
-4. Decisão nova ganha o próximo número livre, a partir da D-096.
+4. Decisão nova ganha o próximo número livre, a partir da D-097.
 5. Se uma decisão mudar, marque a antiga como substituída e diga por qual.
 
 ## Marca
@@ -73,3 +73,4 @@ As decisões do site e do painel ficam no repositório `sua-agente-de-viagens-ap
 | D-093 | 2026-12-09 | O título do topo fica Pacotes de viagem feitos sob medida para você, e o texto das boas-vindas fica como está aplicado. Ordem até o lançamento: configurar a VPS, testar o conector pela conta de Lucas Venazzi, fase 4 do conector e galeria do hotel; depois as skills e a árvore de projetos da conta da Gaby no Claude e os templates de post feitos com a skill de Design; só então a validação com a Gaby. A otimização dos perfis do Instagram fica para o dia do lançamento da marca. Ajusta a D-092. | direção Lucas Venazzi |
 | D-094 | 2026-12-09 | A Gaby terá quatro skills no Claude: Gestão do App, Conteúdo Social, Design e Vendas. As quatro skills do conector da D-089 viram guias dentro de Gestão do App. A ordem é guia de tom de voz, Gestão do App, Conteúdo Social e Design com os templates de post; Vendas só é construída depois da validação com a Gaby. Projetos no Claude dela: Pacotes e site, Conteúdo e Design, com Comercial depois. Detalhes em `claude/proposta-de-skills.md`. Ajusta a D-089. | aprovada por Lucas Venazzi |
 | D-095 | 2026-12-09 | O conector do painel se chama Sua Agente de Viagens - MCP App Manager no Claude, e a skill Gestão do App reconhece também Painel do Site e Painel da Gaby. Noronha e Ushuaia criados pelo orçamento da Orinter substituem os cadastrados à mão; os antigos ficam Inativos e são excluídos depois. | direção Lucas Venazzi |
+| D-096 | 2026-12-09 | Skills Conteúdo Social e Design escritas em `claude/skills/`. A Conteúdo Social escreve e planeja os dois perfis pela estratégia de 90 dias e não publica, não agenda, nem mexe em bio e destaques, que ficam para o lançamento. A Design escolhe o template, prepara o pedido para o Claude Design e confere a arte. Os 10 templates de post são Capa com foto, Capa em cor, Lista e passo a passo, Pacote, Pergunta e resposta, Depoimento, Frase da marca, Chamada do WhatsApp, Capa de reels e story e Opinião da Gaby, e substituem os códigos t01 a t10. As fotos geradas na Magnific saem também das artes do Instagram. "Você só aproveita, o resto é comigo" nunca é título de arte. | aprovada por Lucas Venazzi |
