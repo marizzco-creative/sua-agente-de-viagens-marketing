@@ -9,8 +9,8 @@
 1. [observado] O painel foi redesenhado e revisado tela a tela em 08/12 [decisões D-076 a D-081].
 2. [observado] A página inicial foi reordenada e a página do pacote passou ao modelo do orçamento da Orinter [decisões D-082 e D-083]. O registro está na rodada 45.
 3. [observado] Fases 1 e 2 do conector enviadas ao GitHub em 09/12. Fase 3 enviada ao GitHub em 09/12. O bastidor mora aqui [decisão D-090].
-4. [recomendação] O título novo do topo aguarda a escolha de Lucas entre as opções abaixo.
-5. [observado] O cinza neutro da D-080 ainda não foi aplicado no site, só no painel.
+4. [decisão D-092] Especialidades e areia do site ficam como estão; templates e Instagram só depois do site; o conector é testado em produção pela conta de Lucas antes da Gaby.
+5. [observado] Domínio comprado pela Gaby, com acesso de Lucas no Registro.br. VPS KVM 2 da Hostinger contratada, com Ubuntu 24.04, ainda sem configuração.
 
 ## Próxima conversa: decisões da fase 3 e fase 4 do conector
 
@@ -18,7 +18,7 @@
 - [observado] Noronha recriado pelo conector ficou com o mesmo texto de página do modelo [decisão D-088]. Diferenças: estrelas e bagagem a mais, fotos iguais em outra ordem e descrição das fotos genérica.
 - [decisão D-091] Aprovadas as três escolhas da fase 3: término até 06:00 conta o dia da saída; até 20 fotos por hotel; estrelas e bagagem da Orinter ficam no pacote.
 - [recomendação] Fase 4, nesta ordem: Ver fotos, para o Claude descrever e ordenar as do hotel; ajustar hospedagem sem reescrever a lista; atualizar pacote da Orinter; depois posts, destinos, textos do site, estatísticas e as quatro skills.
-- [observado] O conector continua entrando só por chave; o login da Gaby precisa de decisão antes da VPS.
+- [observado] A documentação do Claude de 09/12 lista o cabeçalho Authorization entre os que todo conector pode usar, em todos os planos: a chave do painel deve funcionar no Claude da Gaby e no de Lucas sem esperar o Payload 4. Falta confirmar na prática, com a VPS no ar. [recomendação] Seguir com chave, uma por pessoa; OAuth fica para quando o Payload 4 sair estável.
 - [observado] Para testar: painel na 4101, `pnpm leitor` na raiz do apps e uma chave em Configurações > Chaves do conector com os botões marcados. Testes com `pnpm --filter @gaby/painel test:conector`.
 
 ## Onde está cada coisa
@@ -26,7 +26,7 @@
 | O quê | Onde |
 |---|---|
 | Código do site e do painel | `Desktop/sua-agente-de-viagens-apps/`, com `apps/site`, `apps/painel` e `compartilhado` |
-| Decisões numeradas | `decisoes.md`, na raiz deste repositório, próxima livre D-092 |
+| Decisões numeradas | `decisoes.md`, na raiz deste repositório, próxima livre D-093 |
 | Diário da sessão | `_projeto/rodadas/2026-12-09_rodada-48.md`, neste repositório. As rodadas 1 a 43 ficam no repositório arquivado |
 | Plano e etapas | `_projeto/plano.md`, neste repositório |
 | Portas | Site 4100 e painel 4101, pelo `.claude/launch.json` da pasta `sua-agente-de-viagens`; leitor da Orinter na 4102, pelo Docker [decisão D-067] |
@@ -35,13 +35,11 @@
 
 | Item | Situação |
 |---|---|
-| Título do topo | Aplicado no banco local: Sua viagem dos sonhos, com o final que troca. Alternativas: Viagens sob medida, com o final que troca; ou A viagem dos seus sonhos, feita do seu jeito. Lucas escolhe |
-| Especialidades | Voltaram aos 4 cartões coloridos [decisão D-086]. Lucas vai pensar em outra ideia |
-| Galeria de fotos do hotel | O +N fotos do mosaico ainda não abre galeria |
-| Texto das boas-vindas | Proposta nova aplicada no banco local, aguarda Lucas |
-| Neutro no site | Linhas e bordas do site ainda em areia. Aplicar a escala `--neutro-*` se Lucas quiser |
+| Título do topo | [observado] No banco e no conteúdo inicial está Pacotes de viagem feitos sob medida para você, desde 08/12; a retomada antiga dizia Sua viagem dos sonhos. Lucas confirma |
+| Galeria de fotos do hotel | O +N fotos do mosaico ainda não abre galeria. Lucas pediu para construir |
+| Texto das boas-vindas | Proposta nova aplicada no banco local, logo abaixo do topo, aguarda Lucas |
 | Git | Apps e marketing enviados ao GitHub em 09/12 pela conta `marizzco`; a fase 3 também foi enviada em 09/12. O repositório `sua-agente-de-viagens` está arquivado no GitHub e não recebe mais envios [decisão D-069] |
-| Validação com a Gaby, domínio e VPS | Seguem em aberto no `plano.md` |
+| VPS e domínio | VPS contratada, falta configurar; domínio com acesso de Lucas. A Gaby valida depois do teste de Lucas em produção [decisão D-092] |
 
 ## Cuidados que economizam tempo
 
