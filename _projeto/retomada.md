@@ -12,7 +12,9 @@
 4. [decisão D-092] Especialidades e areia do site ficam como estão; templates e Instagram só depois do site; o conector é testado em produção pela conta de Lucas antes da Gaby.
 5. [observado] Site e painel no ar com https em suaagentedeviagens.com.br e painel.suaagentedeviagens.com.br, com a galeria e a fase 4, commit 4ebb0b5. O site segue fora das buscas até o lançamento.
 
-## Próxima conversa: teste do conector em produção
+## Próxima conversa: teste do conector e início das skills
+
+- Proposta das skills em `claude/proposta-de-skills.md`: Gestão do App, Conteúdo Social, Design e Vendas, com Vendas depois da validação. Começar pela aprovação dela, depois o guia de tom de voz e a skill Gestão do App.
 
 - [observado] Fase 4 pronta em 09/12 no computador de Lucas: Ver fotos, Ajustar hospedagem, Mover pacote, Atualizar pacote da Orinter, Criar artigo, Propor e Aplicar texto e Ler estatísticas. Resultado em `sua-agente-de-viagens-apps/especificacoes/conector-do-app/fase-4-demais-areas.md`.
 - Passos: Lucas cria a chave dele no painel de produção e liga no Claude; testar com Noronha e Ushuaia [decisão D-093]. Em produção há um só usuário, Marizzco; a Gaby ganha o dela antes da validação [decisão D-092].
@@ -39,8 +41,9 @@
 |---|---|
 | Git | Apps e marketing enviados ao GitHub em 09/12 pela conta `marizzco`; a fase 3 também foi enviada em 09/12. O repositório `sua-agente-de-viagens` está arquivado no GitHub e não recebe mais envios [decisão D-069] |
 | Ordem até o lançamento | VPS, teste do conector pela conta de Lucas, fase 4 e galeria; depois skills e projetos da Gaby e templates com a skill de Design; então validação com a Gaby. Instagram no dia do lançamento [decisão D-093] |
-| Skills da Gaby | Lucas lembra de App Manager, Social Content, Sales e uma quarta. O registrado é: projetos Pacotes e site, Conteúdo e Design, com Comercial adiado [decisão D-070], em `claude/README.md`; skills do conector Painel da Gaby, Pacote da Orinter, Post do blog e Ajuste de texto do site [decisão D-089]. Confirmar nomes e se Sales volta |
-| VPS e domínio | [observado] VPS 189.12.108.175 configurada em 09/12, com tudo rodando em `/opt/gaby`; entrada pela chave `~/.ssh/gaby_vps` como root. Falta o DNS no Registro.br e ligar o porteiro com https. Detalhes na rodada 49 |
+| Skills da Gaby | [recomendação] Proposta em `claude/proposta-de-skills.md`, aguardando aprovação de Lucas. Antes falta o guia de tom de voz |
+| VPS e domínio | [observado] Site e painel no ar com https desde 09/12, código em `/opt/gaby`; entrada pela chave `~/.ssh/gaby_vps` como root. Detalhes na rodada 49 |
+| Cópia fora da VPS | Lucas pediu uma sugestão de armazenamento acessível; a recomendação é o Cloudflare R2, numa conta da Marizzco ou da Gaby |
 
 ## Cuidados que economizam tempo
 

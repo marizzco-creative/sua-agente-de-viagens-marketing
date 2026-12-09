@@ -21,3 +21,9 @@
 | Design | Artes seguindo o design system |
 
 O projeto Comercial fica para depois [decisão D-070].
+
+## Arquivos
+
+| Arquivo | O que tem |
+|---|---|
+| `proposta-de-skills.md` | As quatro skills propostas, com objetivo, resumo e ordem |
