@@ -8,16 +8,19 @@
 
 1. [observado] O painel foi redesenhado e revisado tela a tela em 08/12 [decisões D-076 a D-081].
 2. [observado] A página inicial foi reordenada e a página do pacote passou ao modelo do orçamento da Orinter [decisões D-082 e D-083]. O registro está na rodada 45.
-3. [observado] Fases 1 e 2 do conector enviadas ao GitHub em 09/12. Fase 3 enviada ao GitHub em 09/12. O bastidor mora aqui [decisão D-090].
+3. [observado] As quatro fases do conector estão prontas no computador de Lucas em 09/12; a fase 4 está na rodada 49. O bastidor mora aqui [decisão D-090].
 4. [decisão D-092] Especialidades e areia do site ficam como estão; templates e Instagram só depois do site; o conector é testado em produção pela conta de Lucas antes da Gaby.
-5. [observado] Domínio comprado pela Gaby, com acesso de Lucas no Registro.br. VPS KVM 2 da Hostinger contratada, com Ubuntu 24.04, ainda sem configuração.
+5. [observado] VPS da Gaby configurada e com tudo rodando por dentro; esperando o domínio passar a apontar para ela para ligar o https.
 
-## Próxima conversa: decisões da fase 3 e fase 4 do conector
+## Próxima conversa: https, atualização da VPS e teste do conector em produção
+
+- [observado] Fase 4 pronta em 09/12 no computador de Lucas: Ver fotos, Ajustar hospedagem, Mover pacote, Atualizar pacote da Orinter, Criar artigo, Propor e Aplicar texto e Ler estatísticas. Resultado em `sua-agente-de-viagens-apps/especificacoes/conector-do-app/fase-4-demais-areas.md`.
+- [observado] A galeria do hotel e a fase 4 ainda não estão na VPS: entram na próxima atualização, depois do https.
+- Passos: ligar o porteiro com `docker compose --profile porteiro up -d` em `/opt/gaby/infra`; conferir o cadeado do site e do painel; atualizar o código da VPS; Lucas cria a chave dele no painel de produção e liga no Claude; testar com Noronha e Ushuaia [decisão D-093].
 
 - [observado] Fase 3 pronta em 09/12: botões Criar pacote da Orinter, Guardar foto por link e Conferir pendências. Resultado em `sua-agente-de-viagens-apps/especificacoes/conector-do-app/fase-3-pacote-completo.md` e na rodada 48.
 - [observado] Noronha recriado pelo conector ficou com o mesmo texto de página do modelo [decisão D-088]. Diferenças: estrelas e bagagem a mais, fotos iguais em outra ordem e descrição das fotos genérica.
 - [decisão D-091] Aprovadas as três escolhas da fase 3: término até 06:00 conta o dia da saída; até 20 fotos por hotel; estrelas e bagagem da Orinter ficam no pacote.
-- [recomendação] Fase 4, nesta ordem: Ver fotos, para o Claude descrever e ordenar as do hotel; ajustar hospedagem sem reescrever a lista; atualizar pacote da Orinter; depois posts, destinos, textos do site, estatísticas e as quatro skills.
 - [observado] A documentação do Claude de 09/12 lista o cabeçalho Authorization entre os que todo conector pode usar, em todos os planos: a chave do painel deve funcionar no Claude da Gaby e no de Lucas sem esperar o Payload 4. Falta confirmar na prática, com a VPS no ar. [recomendação] Seguir com chave, uma por pessoa; OAuth fica para quando o Payload 4 sair estável.
 - [observado] Para testar: painel na 4101, `pnpm leitor` na raiz do apps e uma chave em Configurações > Chaves do conector com os botões marcados. Testes com `pnpm --filter @gaby/painel test:conector`.
 

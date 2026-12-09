@@ -9,8 +9,8 @@
 1. A Gaby enxerga como entrega logo, cores, templates, ajustes de perfil e site.
 2. O que gera resultado é posicionamento, papel de cada perfil, direção de conteúdo e captação; o projeto entrega os dois.
 3. Marca, manual e design system foram aprovados com a Gaby em 2026-11-21 [decisão D-045].
-4. O site e o painel estão prontos no computador local; o conector do Claude está nas fases 1 a 3 de 4.
-5. Faltam a VPS, a fase 4 do conector e a galeria; depois skills, projetos e templates da Gaby; então a validação com ela. Instagram no lançamento [decisão D-093].
+4. O site e o painel estão prontos no computador local, e as quatro fases do conector do Claude também.
+5. Faltam o https da VPS e o teste do conector em produção; depois skills, projetos e templates da Gaby; então a validação com ela. Instagram no lançamento [decisão D-093].
 
 ## Etapas
 
@@ -30,7 +30,7 @@
 |---|---|
 | Site e painel | Aprovados [decisão D-045] e revisados tela a tela até 08/12 [decisões D-076 a D-088]; rodam no computador local, site na 4100 e painel na 4101 [decisão D-067] |
 | Pacotes | Publicado ou Inativo, sem rascunho [decisão D-075]; Noronha, Ushuaia e Canadá vindos da Orinter [decisão D-087] |
-| Conector do Claude | Desenho aprovado [decisão D-089]. Fase 1, o conector básico com as travas, pronta em 08/12. Fase 2, o leitor da Orinter com o botão Ler orçamento, pronta em 09/12. Fase 3, o pacote completo a partir da Orinter, pronta em 09/12. Fase 4 por fazer |
+| Conector do Claude | Desenho aprovado [decisão D-089]. Fase 1, o conector básico com as travas, pronta em 08/12. Fase 2, o leitor da Orinter com o botão Ler orçamento, pronta em 09/12. Fase 3, o pacote completo a partir da Orinter, pronta em 09/12. Fase 4, fotos do hotel, ordem, atualização, blog, textos e estatísticas, pronta em 09/12. Falta o teste em produção |
 | Para ir ao ar | Configurar a VPS KVM 2 da Hostinger, já contratada, e apontar o domínio da Gaby, já com acesso de Lucas. Testar o conector em produção pela conta de Lucas e depois validar com a Gaby [decisão D-092] |
 
 ## Ferramentas definidas
