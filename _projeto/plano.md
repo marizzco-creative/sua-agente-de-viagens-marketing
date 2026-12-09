@@ -9,7 +9,7 @@
 1. A Gaby enxerga como entrega logo, cores, templates, ajustes de perfil e site.
 2. O que gera resultado é posicionamento, papel de cada perfil, direção de conteúdo e captação; o projeto entrega os dois.
 3. Marca, manual e design system foram aprovados com a Gaby em 2026-11-21 [decisão D-045].
-4. O site e o painel estão prontos no computador local; o conector do Claude está nas fases 1 e 2 de 4.
+4. O site e o painel estão prontos no computador local; o conector do Claude está nas fases 1 a 3 de 4.
 5. Faltam templates novos, perfis do Instagram, validação com a Gaby, domínio e VPS.
 
 ## Etapas
@@ -30,7 +30,7 @@
 |---|---|
 | Site e painel | Aprovados [decisão D-045] e revisados tela a tela até 08/12 [decisões D-076 a D-088]; rodam no computador local, site na 4100 e painel na 4101 [decisão D-067] |
 | Pacotes | Publicado ou Inativo, sem rascunho [decisão D-075]; Noronha, Ushuaia e Canadá vindos da Orinter [decisão D-087] |
-| Conector do Claude | Desenho aprovado [decisão D-089]. Fase 1, o conector básico com as travas, pronta em 08/12. Fase 2, o leitor da Orinter com o botão Ler orçamento, pronta em 09/12. Fases 3 e 4 por fazer |
+| Conector do Claude | Desenho aprovado [decisão D-089]. Fase 1, o conector básico com as travas, pronta em 08/12. Fase 2, o leitor da Orinter com o botão Ler orçamento, pronta em 09/12. Fase 3, o pacote completo a partir da Orinter, pronta em 09/12. Fase 4 por fazer |
 | Para ir ao ar | Validação de operação e conteúdo com a Gaby, domínio, VPS e o login da Gaby no conector |
 
 ## Ferramentas definidas
