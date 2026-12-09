@@ -19,6 +19,7 @@
 | Manual de marca | https://claude.ai/artifact/DcnErJLRNMhHLMytBwX6u7 |
 | Design system | https://claude.ai/artifact/W8ndwuYLU3cBLmnWmiJ7nK |
 | Estratégia de conteúdo | https://claude.ai/artifact/KKZ9sH83nmFPoQZXdGmxGW |
+| Cópia dos três para recriar na conta da Gaby | `artefatos-claude/` |
 
 ## Mapa
 

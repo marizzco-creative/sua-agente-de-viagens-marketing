@@ -1,0 +1,118 @@
+{
+  "v": 4,
+  "attachments": {},
+  "createdOnFiles": {
+    "at": "2026-11-08T15:40:00Z",
+    "v": 1
+  },
+  "designSystems": [],
+  "faces": {
+    "inter-tight": {
+      "family": "Inter Tight",
+      "href": "https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500&display=swap"
+    }
+  },
+  "lists": "css",
+  "order": [
+    "capa",
+    "filme-cheio",
+    "conteudo",
+    "div-essencia",
+    "essencia",
+    "div-logo",
+    "logo-principal",
+    "versoes",
+    "simbolo",
+    "protecao",
+    "fundos",
+    "incorretos",
+    "div-cores",
+    "paleta",
+    "combinacoes",
+    "degrades",
+    "respiro-cores",
+    "formas",
+    "div-tipografia",
+    "fonte",
+    "fonte-2",
+    "hierarquia",
+    "respiro-tipo",
+    "div-fotografia",
+    "fotografia",
+    "fotografia-2",
+    "ensaio-1",
+    "ensaio-2",
+    "ensaio-3",
+    "ensaio-4",
+    "ensaio-5",
+    "ensaio-6",
+    "marca-na-foto",
+    "frases",
+    "div-social",
+    "posts",
+    "posts-2",
+    "stories",
+    "takes-1",
+    "reels",
+    "videos-promo",
+    "teaser",
+    "elementos",
+    "elementos-2",
+    "cantos",
+    "perfil",
+    "div-aplicacoes",
+    "papelaria",
+    "produtos-1",
+    "produtos-2",
+    "cores-camisetas",
+    "cores-bones",
+    "produtos-4",
+    "produtos-5",
+    "respiro-mosaico",
+    "momentos",
+    "momentos-2",
+    "div-mundo",
+    "midia",
+    "respiro-fim",
+    "fim"
+  ],
+  "sections": {
+    "s0": {
+      "description": "Capa, filme da marca e conteúdo do manual.",
+      "start": "capa"
+    },
+    "s1": {
+      "description": "Essência: a promessa e o jeito da marca.",
+      "start": "div-essencia"
+    },
+    "s2": {
+      "description": "Logo: versões, símbolo, proteção, fundos e usos incorretos.",
+      "start": "div-logo"
+    },
+    "s3": {
+      "description": "Cores: paleta com o verde em destaque, combinações, degradês e formas.",
+      "start": "div-cores"
+    },
+    "s4": {
+      "description": "Tipografia: Inter Tight, fonte única, e a regra de uso.",
+      "start": "div-tipografia"
+    },
+    "s5": {
+      "description": "Fotografia: direção com natureza, o ensaio da Gaby, marca na foto e frases.",
+      "start": "div-fotografia"
+    },
+    "s6": {
+      "description": "Social media: posts, stories, vídeos e perfil.",
+      "start": "div-social"
+    },
+    "s7": {
+      "description": "Aplicações: papelaria e produtos.",
+      "start": "div-aplicacoes"
+    },
+    "s8": {
+      "description": "No mundo: mídia e encerramento.",
+      "start": "div-mundo"
+    }
+  },
+  "title": "Gaby Mochi - Sua Agente de Viagens - Manual de Marca"
+}

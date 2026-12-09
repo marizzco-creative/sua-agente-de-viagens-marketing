@@ -1,0 +1,143 @@
+{
+  "v": 5,
+  "attachments": {},
+  "createdOnFiles": {
+    "at": "2026-11-14T15:05:00Z",
+    "v": 1
+  },
+  "designSystems": [],
+  "faces": {
+    "instrument-sans": {
+      "family": "Instrument Sans",
+      "href": "https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400..700&display=swap"
+    },
+    "instrument-serif": {
+      "family": "Instrument Serif",
+      "href": "https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&display=swap"
+    }
+  },
+  "format": {
+    "shared": [
+      "project/deck.css"
+    ],
+    "v": 1
+  },
+  "lists": "css",
+  "order": [
+    "capa",
+    "roteiro",
+    "virada",
+    "respiro-1",
+    "por-que",
+    "enfase-gente",
+    "caminho",
+    "dois-perfis",
+    "div-gaby",
+    "territorios",
+    "ganchos",
+    "enfase-gancho",
+    "semana",
+    "g-mix",
+    "respiro-2",
+    "g-series",
+    "g-formatos-mapa",
+    "g-formatos-1",
+    "g-formatos-2",
+    "g-formatos-3",
+    "g-formatos-4",
+    "g-formatos-5",
+    "g-pratica",
+    "ex-feed-gaby",
+    "ex-reels-gaby",
+    "ex-carrossel-gaby",
+    "ex-stories-gaby",
+    "fases",
+    "g-ideias-1",
+    "g-ideias-2",
+    "g-ideias-3",
+    "g-ideias-4",
+    "g-ideias-5",
+    "g-ideias-6",
+    "g-ideias-7",
+    "g-ideias-8",
+    "g-ideias-9",
+    "g-ideias-10",
+    "div-empresa",
+    "empresa",
+    "enfase-palavra",
+    "e-mix",
+    "e-series",
+    "collab",
+    "e-formatos-mapa",
+    "e-formatos-1",
+    "e-formatos-2",
+    "e-formatos-3",
+    "e-formatos-4",
+    "e-formatos-5",
+    "e-pratica",
+    "ex-feed-empresa",
+    "ex-carrossel-empresa",
+    "ex-posts-empresa",
+    "ex-stories-empresa",
+    "ex-collab",
+    "respiro-3",
+    "e-ideias-1",
+    "e-ideias-2",
+    "e-ideias-3",
+    "e-ideias-4",
+    "e-ideias-5",
+    "e-ideias-6",
+    "e-ideias-7",
+    "e-ideias-8",
+    "e-ideias-9",
+    "e-ideias-10",
+    "div-referencias",
+    "ref-dora",
+    "ref-vivi",
+    "ref-alfredo",
+    "enfase-4x",
+    "div-medir",
+    "medir",
+    "gaby-precisa",
+    "fim"
+  ],
+  "sections": {
+    "s0": {
+      "description": "A virada: a Gaby como formadora de opinião.",
+      "start": "capa"
+    },
+    "s1": {
+      "description": "O perfil da Gaby: territórios, ganchos, semana, séries e 10 formatos.",
+      "start": "div-gaby"
+    },
+    "s2": {
+      "description": "A Gaby na prática: feed, reels, carrossel e stories.",
+      "start": "g-pratica"
+    },
+    "s3": {
+      "description": "As 50 ideias da Gaby.",
+      "start": "fases"
+    },
+    "s4": {
+      "description": "O perfil da empresa: o que posta, séries, collab e 10 formatos.",
+      "start": "div-empresa"
+    },
+    "s5": {
+      "description": "A empresa na prática: feed, carrossel, posts, stories e collab.",
+      "start": "e-pratica"
+    },
+    "s6": {
+      "description": "As 50 ideias da empresa.",
+      "start": "respiro-3"
+    },
+    "s7": {
+      "description": "Referências que mostram que isso funciona.",
+      "start": "div-referencias"
+    },
+    "s8": {
+      "description": "Como medir e o que precisamos da Gaby.",
+      "start": "div-medir"
+    }
+  },
+  "title": "Gaby Mochi - Sua Agente de Viagens - Estratégia de Conteúdo"
+}

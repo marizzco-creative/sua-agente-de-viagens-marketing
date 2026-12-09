@@ -19,3 +19,6 @@ __pycache__/
 *.mov
 *.wav
 
+
+# Vídeos dos artefatos, necessários para recriar na conta da Gaby
+!artefatos-claude/**/*.mp4
