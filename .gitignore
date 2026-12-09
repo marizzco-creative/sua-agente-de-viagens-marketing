@@ -19,3 +19,4 @@ __pycache__/
 *.mov
 *.wav
 
+claude/skills/_zips/

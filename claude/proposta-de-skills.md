@@ -59,7 +59,8 @@
 | Design | Design | Manual de marca e design system |
 | Comercial, depois | Vendas | Tom de voz, serviços e escopo, público |
 
-- [hipótese] No Claude, a skill fica ligada para a conta inteira, e não por projeto; o projeto dá as instruções e os arquivos. Conferir no começo da construção.
+- [observado em 09/12, na documentação do Claude] A skill fica ligada para a conta inteira, em Personalizar > Skills, e não por projeto; o projeto dá as instruções e os arquivos. O Claude abre a skill quando o pedido combina com a descrição dela, ou quando a Gaby digita `/` e escolhe.
+- [recomendação] Cada skill leva dentro dela o guia de tom de voz e o que mais precisar, para funcionar em qualquer conversa. A descrição de cada skill diz com clareza quando usar, para uma não abrir no lugar da outra.
 
 ## O que vem antes
 

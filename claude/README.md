@@ -27,3 +27,7 @@ O projeto Comercial fica para depois [decisão D-070].
 | Arquivo | O que tem |
 |---|---|
 | `proposta-de-skills.md` | As quatro skills aprovadas, com objetivo, resumo e ordem [decisão D-094] |
+| `skills/gestao-do-app/` | Skill Gestão do App: `SKILL.md` e os guias Pacote da Orinter, Artigo do blog, Textos do site e Estatísticas em `references/` |
+| `skills/empacotar.py` | Monta o zip de uma skill em `skills/_zips/`, fora do Git, juntando o guia de tom de voz de `02_estrategia/` |
+
+[observado em 09/12] A skill vale para a conta inteira, não por projeto. Por isso o tom de voz vai dentro do zip de cada skill; a fonte única continua em `02_estrategia/tom-de-voz.md`.

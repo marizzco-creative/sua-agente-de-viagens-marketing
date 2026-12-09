@@ -24,5 +24,6 @@
 | `rodadas/2026-12-09_rodada-47.md` | Fase 2 do conector, o leitor da Orinter |
 | `rodadas/2026-12-09_rodada-48.md` | Fase 3 do conector, o pacote completo a partir da Orinter |
 | `rodadas/2026-12-09_rodada-49.md` | VPS da Gaby configurada, galeria do hotel e fase 4 do conector |
+| `rodadas/2026-12-09_rodada-50.md` | Teste do conector em produção, guia de tom de voz e skill Gestão do App |
 
 Ao criar uma rodada, acrescente uma linha nesta lista.
