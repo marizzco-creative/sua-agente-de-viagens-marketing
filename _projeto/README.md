@@ -26,5 +26,6 @@
 | `rodadas/2026-12-09_rodada-49.md` | VPS da Gaby configurada, galeria do hotel e fase 4 do conector |
 | `rodadas/2026-12-09_rodada-50.md` | Teste do conector em produção, guia de tom de voz e skill Gestão do App |
 | `rodadas/2026-12-09_rodada-51.md` | Skills Conteúdo Social e Design e os 10 templates propostos |
+| `rodadas/2026-12-09_rodada-52.md` | Limpeza da Magnific e leva 1 dos templates no design system |
 
 Ao criar uma rodada, acrescente uma linha nesta lista.

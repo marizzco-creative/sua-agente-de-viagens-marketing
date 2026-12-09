@@ -23,13 +23,13 @@ O perfil @gabymochi quase não usa arte. Lá só entra o template 10 e, se ela q
 
 ### 1. Capa com foto
 
-- Base: PostCapa com foto.
+- Base: peça **PostCapa** com foto.
 - Como é: foto do destino ou da Gaby com véu azul escuro suave no alto e na base. No alto, à esquerda: etiqueta rosa com texto azul escuro, título branco com a palavra de destaque em verde pastel, uma frase. Na base: logo horizontal areia à esquerda e botão verde pastel com texto azul escuro à direita.
 - A Gaby fornece: rótulo, título com a palavra de destaque, frase, texto do botão e a foto.
 
 ### 2. Capa em cor
 
-- Base: PostCapa em bloco verde ou azul escuro.
+- Base: peça **PostCapa** em bloco verde ou azul escuro.
 - Verde: título e texto azul escuro, etiqueta rosa, ícone azul. A palavra de destaque fica na cor do título.
 - Azul escuro: título e texto areia clara, palavra de destaque verde pastel, etiqueta rosa, ícone verde ou areia.
 - Nunca bloco azul claro ou rosa na peça inteira.
@@ -37,13 +37,13 @@ O perfil @gabymochi quase não usa arte. Lá só entra o template 10 e, se ela q
 
 ### 3. Lista e passo a passo
 
-- Base: PostLista.
+- Base: peça **PostLista**.
 - Como é: fundo areia clara, título azul escuro, até três itens por slide. Número dentro de círculo verde pastel quando a ordem importa, itens separados por fio fino. Etiqueta rosa no alto à esquerda, número do slide à direita, ícone azul pequeno no canto de baixo.
 - A Gaby fornece: título e de um a três itens curtos. Regra de documento, seguro ou visto que não estiver confirmada fica `[confirmar]`.
 
 ### 4. Pacote
 
-- Base: nova, a partir do PostCapa com foto e do cartão de pacote do site.
+- Base: peça **Pacote** do design system.
 - Como é: foto do destino na metade de cima, com canto reto na borda da arte. Embaixo, sobre areia clara: etiqueta rosa da linha de viagem, nome do pacote em azul escuro e um cartão com canto de 14 px com noites, saída e o que inclui, em até quatro linhas.
 - Preço só se a Gaby der, com a data do orçamento. Sem preço, escreva "Sob consulta" ou deixe sem.
 - A Gaby fornece: o pacote do site ou do orçamento e a foto do destino.
@@ -68,13 +68,13 @@ O perfil @gabymochi quase não usa arte. Lá só entra o template 10 e, se ela q
 
 ### 8. Chamada do WhatsApp
 
-- Base: nova.
+- Base: peça **ChamadaWhatsApp** do design system.
 - Como é: fundo azul escuro. Em cima, a frase "Chama no WhatsApp do link com a palavra" em areia clara. No centro, a palavra grande dentro de uma etiqueta rosa com texto azul escuro, como FAMÍLIA. Na base, o botão verde do WhatsApp com texto branco e a logo horizontal areia.
 - Uma palavra só por peça: FAMÍLIA, A DOIS, RESORT, AVENTURA, JULHO ou CARNAVAL.
 
 ### 9. Capa de reels e story
 
-- Base: Story.
+- Base: peça **Story**.
 - Como é: fundo areia clara, azul escuro, verde pastel ou foto com véu. Na área segura: ícone pequeno, etiqueta, título em até três linhas e frase curta.
 - Capa de reels: o gancho do vídeo como título, legível também no recorte quadrado do perfil, por isso tudo no centro.
 - Story de chamada: texto de ação no fim, como "Responde aqui que eu te ajudo", em vez de botão desenhado.

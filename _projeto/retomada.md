@@ -1,7 +1,7 @@
 # Retomada da próxima conversa
 
 - Data: 2026-12-09
-- Fonte: sessão das skills Conteúdo Social e Design, rodada 51
+- Fonte: leva 1 dos templates, rodada 52
 - Status: ativo, substituir a cada fim de leva
 
 ## Resumo em 5 linhas
@@ -9,15 +9,14 @@
 1. [observado] Site e painel no ar com https em suaagentedeviagens.com.br e painel.suaagentedeviagens.com.br/admin.
 2. [observado] Skill Gestão do App instalada e testada no Claude de Lucas, com o conector Sua Agente de Viagens - MCP App Manager [decisão D-095].
 3. [observado] Skills Conteúdo Social e Design escritas e empacotadas em `claude/skills/_zips/`; falta Lucas instalar e testar [decisão D-096].
-4. [decisão D-096] Dez templates de post definidos dentro da skill Design; falta desenhar cada um no Claude Design.
+4. [decisão D-097] Templates 1 a 4 e 8 publicados como peças do design system, versão 53; faltam 5, 6, 7, 9 e 10.
 5. [decisão D-094] Vendas só depois da validação com a Gaby.
 
 ## Próxima conversa: teste das skills e desenho dos templates
 
 - Ver o resultado do teste de Lucas com as duas skills e corrigir o que ele apontar, como na rodada 50.
 - [hipótese] Conferir se a skill Design abre dentro do Claude Design ou só no chat.
-- Desenhar os 10 templates com a skill Design. Decidir se viram peças novas no design system publicado, https://claude.ai/artifact/W8ndwuYLU3cBLmnWmiJ7nK, ou ficam só no Claude Design.
-- [recomendação] Tirar do design system publicado as fotos da Magnific do grupo Viagens e a frase "Você só aproveita, o resto é comigo" dos exemplos [decisão D-096].
+- Receber a aprovação da leva 1 e fazer a leva 2 no design system publicado, https://claude.ai/artifact/W8ndwuYLU3cBLmnWmiJ7nK, com os templates 5, 6, 7, 9 e 10 [decisão D-097].
 - Depois: projetos Pacotes e site, Conteúdo e Design na conta da Gaby, usuário e chave dela no painel e a validação.
 - Para empacotar: `python claude/skills/empacotar.py NOME`. Arquivos extras de cada skill ficam na lista EXTRAS do script.
 
@@ -25,10 +24,10 @@
 
 | O quê | Onde |
 |---|---|
-| Código do site, do painel e do leitor | `Desktop/sua-agente-de-viagens-apps/`, último commit 11eaae1 |
+| Código do site, do painel e do leitor | `Desktop/sua-agente-de-viagens-apps/`, último commit ddc056f, com os cartões da home mais baixos |
 | Skills da Gaby | `claude/skills/`, neste repositório |
-| Decisões numeradas | `decisoes.md`, próxima livre D-097 |
-| Diário da sessão | `_projeto/rodadas/2026-12-09_rodada-51.md` |
+| Decisões numeradas | `decisoes.md`, próxima livre D-098 |
+| Diário da sessão | `_projeto/rodadas/2026-12-09_rodada-52.md` |
 | Plano e etapas | `_projeto/plano.md` |
 
 ## Pendências

@@ -12,7 +12,7 @@ Sistema visual da **Gaby Mochi - Sua Agente de Viagens**: pacotes de viagem pers
 | Fale assim | Evite |
 |---|---|
 | Férias em família sem preocupação. | Consulte nossos pacotes imperdíveis! |
-| Você só aproveita, o resto é comigo. | Oferecemos assessoria completa em turismo. |
+| Me conta o que vocês amam e eu desenho o roteiro. | Oferecemos assessoria completa em turismo. |
 | Aéreo, hospedagem, transfer e passeios num só lugar. | PROMOÇÃO RELÂMPAGO!!! |
 
 ## Cores
@@ -73,7 +73,7 @@ Sistema visual da **Gaby Mochi - Sua Agente de Viagens**: pacotes de viagem pers
 ## Fotografia
 
 - Mais escura, com mais cor e mais natureza. Paisagem grande com a pessoa pequena, gente vivendo e não posando, luz de fim de tarde.
-- O grupo **Viagens** traz quatro fotos de exemplo da direção, geradas na Magnific: casal no alto de uma pedra sobre uma baía, viajante no teto de um jipe num cânion, casal na rede de um catamarã e viajante numa praia de coqueiros. Não são clientes nem pacotes reais.
+- Para destino e pacote, use a foto real do destino que a Gaby fornecer, como a do pacote no site. Nunca foto gerada por inteligência artificial nem banco de imagens que finja ser cliente.
 - Para falar da Gaby e do atendimento, use as fotos do ensaio dela, do grupo **Fotos**. Fotos de clientes só com autorização registrada.
 - Texto sobre foto em `branco` ou `areia-clara`, com véu `azul-escuro` suave atrás para dar leitura; a palavra de destaque pode ir em `verde`.
 - Evite foto de catálogo de hotel, piscina vazia, céu azul estourado e montagem com vários destinos.
@@ -89,8 +89,12 @@ Sistema visual da **Gaby Mochi - Sua Agente de Viagens**: pacotes de viagem pers
 
 ## Peças prontas
 
-- **PostCapa**: capa de post ou primeiro slide de carrossel, com foto ou bloco `verde` ou `azul-escuro`.
-- **PostLista**: slide de dicas ou passo a passo.
+Os templates de post têm número, usado pela skill Design da Gaby.
+
+- **PostCapa**: templates 1, Capa com foto, e 2, Capa em cor, em bloco `verde` ou `azul-escuro`. Capa de post ou primeiro slide de carrossel.
+- **PostLista**: template 3, Lista e passo a passo.
+- **Pacote**: template 4, um pacote com foto do destino e cartão de noites, saída e o que inclui.
+- **ChamadaWhatsApp**: template 8, último slide com a palavra para chamar no WhatsApp.
 - **Story**: story com rótulo, título e chamada.
 - **Botao** e **Rotulo**: chamadas e etiquetas.
 - **TopoSite**: topo do site com foto de viagem, etiqueta, título e botões.

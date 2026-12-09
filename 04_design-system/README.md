@@ -1,16 +1,16 @@
 # Design system
 
-- Data: 2026-11-09, revisado em 2026-12-08
+- Data: 2026-11-09, revisado em 2026-12-09
 - Fonte: manual em slides; logo do kit `03_marca/logos/kit/`; direção visual da proposta 3 [decisão D-072]; site [decisão D-037]
 - Status: versão 7: a versão 5 atualizada para a D-072, com Inter Tight no lugar da Instrument Sans e da Instrument Serif, verde pastel como destaque, rosa em toques maiores e fotos de viagem, e depois para a escala de cantos da D-074 [decisões D-045, D-072 e D-074]
-- Publicado: https://claude.ai/artifact/W8ndwuYLU3cBLmnWmiJ7nK, versão 50, de 2026-12-08, id 1796716383-d611
+- Publicado: https://claude.ai/artifact/W8ndwuYLU3cBLmnWmiJ7nK, versão 53, de 2026-12-09, id 1796843057-4c6b
 - Versão 1, só histórico: https://claude.ai/artifact/Lnh28ZxpUs59sJdqM6yj8s, publicada por outra conta e sem acesso a partir da conta da equipe
 
 ## Resumo em 5 linhas
 
 1. A caixa de peças da marca para o Claude Design criar artes sem sair do padrão [decisão D-004].
-2. Tem 11 cores com notas de contraste, a Inter Tight como fonte única, espaçamentos, uma escala de sete cantos, 11 logos, 4 fotos de viagem e 6 fotos do ensaio da Gaby [decisões D-072 e D-074].
-3. Peças: PostCapa, PostLista, Story, Botao, Rotulo e TopoSite, mais a capa do sistema.
+2. Tem 11 cores com notas de contraste, a Inter Tight como fonte única, espaçamentos, uma escala de sete cantos, 11 logos e 6 fotos do ensaio da Gaby; as fotos da Magnific saíram [decisão D-097] [decisões D-072 e D-074].
+3. Peças: PostCapa, PostLista, Pacote, ChamadaWhatsApp, Story, Botao, Rotulo e TopoSite, mais a capa do sistema. Os templates de post 1 a 4 e 8 já são peças [decisão D-097].
 4. A pasta `sistema/project/` é a cópia do que foi publicado; os nomes seguem o formato do Claude, não a regra de nomes do repositório.
 5. Para mudar, edite a cópia em `sistema/project/` e publique de novo no mesmo link.
 
@@ -21,9 +21,8 @@
 | `instrucoes-claude-design.md` | Como a Gaby usa o design system no Claude Design |
 | `sistema/project/README.md` | Regras da marca para quem cria as artes |
 | `sistema/project/tokens.json` | Cores, fonte, espaçamentos e cantos |
-| `sistema/project/components/` | As seis peças prontas e a capa, cada uma com regras e prévia |
+| `sistema/project/components/` | As oito peças prontas e a capa, cada uma com regras e prévia |
 | `sistema/project/assets/Logos/README.md` | Uso das 11 logos: horizontal, vertical e ícone em azul, areia e branco, e o ícone em azul claro e verde. Os arquivos são os de `03_marca/logos/kit/`, enviados ao link publicado. A logo rosa ficou de fora |
-| `sistema/project/assets/Viagens/README.md` | Quatro fotos de exemplo da direção de fotografia, geradas na Magnific, de `03_marca/fotografia-direcao/` [decisão D-072] |
 | `sistema/project/assets/Fotos/README.md` | Seis fotos do ensaio da Gaby, de `03_marca/ensaio-gaby/`, para falar dela e do atendimento |
 | `sistema/project/design-system.json` | Índice do sistema publicado |
 

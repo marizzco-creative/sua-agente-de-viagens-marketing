@@ -1,4 +1,4 @@
-Fotos do ensaio da Gaby, para as peças que falam dela e do atendimento. Sempre com a Gaby no centro e luz natural. Para clima de viagem, use o grupo **Viagens**.
+Fotos do ensaio da Gaby, para as peças que falam dela e do atendimento. Sempre com a Gaby no centro e luz natural. Para destino e pacote, use a foto real do destino fornecida pela Gaby.
 
 - `foto-gaby-retrato-mapa.webp`: Gaby sorrindo diante de um mapa antigo, de jaqueta verde pastel.
 - `foto-gaby-passaportes.webp`: Gaby rindo com passaportes na mão, junto à mesa de trabalho.
