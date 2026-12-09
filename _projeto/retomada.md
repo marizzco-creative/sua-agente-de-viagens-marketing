@@ -35,7 +35,6 @@
 
 | Item | Situação |
 |---|---|
-| Galeria de fotos do hotel | O +N fotos do mosaico ainda não abre galeria. Lucas pediu para construir |
 | Git | Apps e marketing enviados ao GitHub em 09/12 pela conta `marizzco`; a fase 3 também foi enviada em 09/12. O repositório `sua-agente-de-viagens` está arquivado no GitHub e não recebe mais envios [decisão D-069] |
 | Ordem até o lançamento | VPS, teste do conector pela conta de Lucas, fase 4 e galeria; depois skills e projetos da Gaby e templates com a skill de Design; então validação com a Gaby. Instagram no dia do lançamento [decisão D-093] |
 | Skills da Gaby | Lucas lembra de App Manager, Social Content, Sales e uma quarta. O registrado é: projetos Pacotes e site, Conteúdo e Design, com Comercial adiado [decisão D-070], em `claude/README.md`; skills do conector Painel da Gaby, Pacote da Orinter, Post do blog e Ajuste de texto do site [decisão D-089]. Confirmar nomes e se Sales volta |
