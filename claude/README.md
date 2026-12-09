@@ -16,7 +16,7 @@
 
 | Projeto | Para que serve |
 |---|---|
-| Pacotes e site | A Gaby envia o PDF do orçamento e o pacote entra como rascunho no painel |
+| Pacotes e site | A Gaby cola o link do orçamento da Orinter e cuida do site pelo conector do app; o pacote entra Inativo no painel [decisão D-089] |
 | Conteúdo | Planejamento do dia, da semana e do mês e legendas para os dois perfis |
 | Design | Artes seguindo o design system |
 
