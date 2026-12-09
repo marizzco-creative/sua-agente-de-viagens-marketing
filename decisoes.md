@@ -9,7 +9,7 @@
 1. Só entram aqui as decisões que valem hoje. As substituídas ficam no repositório arquivado.
 2. Os números D-000 são os mesmos do registro original, para dar para rastrear.
 3. A marca foi fechada com a Gaby em 2026-11-21 [decisão D-045]. Tudo parte dela.
-4. Decisão nova ganha o próximo número livre, a partir da D-082.
+4. Decisão nova ganha o próximo número livre, a partir da D-091.
 5. Se uma decisão mudar, marque a antiga como substituída e diga por qual.
 
 ## Marca
@@ -45,6 +45,7 @@
 | D-069 | 2026-12-08 | O projeto passa a ter dois repositórios: `sua-agente-de-viagens-marketing`, com marca, conteúdo e skills, e `sua-agente-de-viagens-apps`, com site, painel e infraestrutura. Este começa limpo, só com a entrega final. O repositório antigo fica arquivado, só para consulta. | direção Lucas Venazzi |
 | D-070 | 2026-12-08 | A estratégia comercial sai por enquanto e volta mais para frente. A Gaby ainda está se adaptando aos posts e ao site novo. | direção Lucas Venazzi |
 | D-071 | 2026-12-08 | O cadastro de pacotes é feito pelo Claude: a Gaby envia o PDF do orçamento da Orinter e um conector próprio, rodando na VPS, cria o pacote como rascunho no painel. As fotos vêm primeiro do material da Orinter. O agendamento de posts usa um aplicativo interno na conta Meta Business da Gaby. | direção Lucas Venazzi |
+| D-090 | 2026-12-09 | O bastidor do projeto passa a morar em `_projeto/` neste repositório: retomada, plano e o diário das rodadas a partir da 44. Toda conversa nova começa por `_projeto/retomada.md`. O repositório `sua-agente-de-viagens` continua arquivado no GitHub, só para consulta, com as rodadas 1 a 43. Ajusta a D-069. | direção Lucas Venazzi |
 
 ## Site
 

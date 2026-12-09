@@ -52,6 +52,7 @@ Nunca transforme hipótese em fato. Nunca invente serviço, preço, destino domi
 
 | Pasta | Para que serve |
 |---|---|
+| `_projeto/` | Bastidor: retomada, plano e rodadas [decisão D-090]. Não vai para a Gaby |
 | `claude/` | Instruções dos projetos e skills da Gaby no Claude |
 | `01_negocio/` | Quem é a empresa, serviços e público |
 | `02_estrategia/` | Arquitetura de marca e papel dos dois perfis |
@@ -62,9 +63,11 @@ Nunca transforme hipótese em fato. Nunca invente serviço, preço, destino domi
 
 ## 7. Ao terminar uma sessão de trabalho
 
-1. Se houve decisão, adicione em `decisoes.md` com número novo.
-2. Atualize o `README.md` das pastas que mudaram.
-3. Faça um commit curto em português descrevendo o que mudou.
+1. Registre o que mudou em `_projeto/rodadas/` com o nome `AAAA-MM-DD_rodada-NN.md`, curto, e acrescente a linha no `_projeto/README.md`. Vale também para sessões feitas no `sua-agente-de-viagens-apps` [decisão D-090].
+2. Atualize `_projeto/retomada.md` e o status em `_projeto/plano.md`.
+3. Se houve decisão, adicione em `decisoes.md` com número novo.
+4. Atualize o `README.md` das pastas que mudaram.
+5. Faça um commit curto em português descrevendo o que mudou.
 
 ## 8. Privacidade e Git
 
