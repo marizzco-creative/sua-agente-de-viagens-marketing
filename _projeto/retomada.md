@@ -10,13 +10,12 @@
 2. [observado] A página inicial foi reordenada e a página do pacote passou ao modelo do orçamento da Orinter [decisões D-082 e D-083]. O registro está na rodada 45.
 3. [observado] As quatro fases do conector estão prontas no computador de Lucas em 09/12; a fase 4 está na rodada 49. O bastidor mora aqui [decisão D-090].
 4. [decisão D-092] Especialidades e areia do site ficam como estão; templates e Instagram só depois do site; o conector é testado em produção pela conta de Lucas antes da Gaby.
-5. [observado] VPS da Gaby configurada e com tudo rodando por dentro; esperando o domínio passar a apontar para ela para ligar o https.
+5. [observado] Site e painel no ar com https em suaagentedeviagens.com.br e painel.suaagentedeviagens.com.br, com a galeria e a fase 4, commit 4ebb0b5. O site segue fora das buscas até o lançamento.
 
-## Próxima conversa: https, atualização da VPS e teste do conector em produção
+## Próxima conversa: teste do conector em produção
 
 - [observado] Fase 4 pronta em 09/12 no computador de Lucas: Ver fotos, Ajustar hospedagem, Mover pacote, Atualizar pacote da Orinter, Criar artigo, Propor e Aplicar texto e Ler estatísticas. Resultado em `sua-agente-de-viagens-apps/especificacoes/conector-do-app/fase-4-demais-areas.md`.
-- [observado] A galeria do hotel e a fase 4 ainda não estão na VPS: entram na próxima atualização, depois do https.
-- Passos: ligar o porteiro com `docker compose --profile porteiro up -d` em `/opt/gaby/infra`; conferir o cadeado do site e do painel; atualizar o código da VPS; Lucas cria a chave dele no painel de produção e liga no Claude; testar com Noronha e Ushuaia [decisão D-093].
+- Passos: Lucas cria a chave dele no painel de produção e liga no Claude; testar com Noronha e Ushuaia [decisão D-093]. Em produção há um só usuário, Marizzco; a Gaby ganha o dela antes da validação [decisão D-092].
 
 - [observado] Fase 3 pronta em 09/12: botões Criar pacote da Orinter, Guardar foto por link e Conferir pendências. Resultado em `sua-agente-de-viagens-apps/especificacoes/conector-do-app/fase-3-pacote-completo.md` e na rodada 48.
 - [observado] Noronha recriado pelo conector ficou com o mesmo texto de página do modelo [decisão D-088]. Diferenças: estrelas e bagagem a mais, fotos iguais em outra ordem e descrição das fotos genérica.
