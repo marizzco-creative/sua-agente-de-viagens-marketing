@@ -26,4 +26,4 @@ O projeto Comercial fica para depois [decisão D-070].
 
 | Arquivo | O que tem |
 |---|---|
-| `proposta-de-skills.md` | As quatro skills propostas, com objetivo, resumo e ordem |
+| `proposta-de-skills.md` | As quatro skills aprovadas, com objetivo, resumo e ordem [decisão D-094] |

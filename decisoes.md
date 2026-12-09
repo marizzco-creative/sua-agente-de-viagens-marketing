@@ -9,7 +9,7 @@
 1. Só entram aqui as decisões que valem hoje. As substituídas ficam no repositório arquivado.
 2. Os números D-000 são os mesmos do registro original, para dar para rastrear.
 3. A marca foi fechada com a Gaby em 2026-11-21 [decisão D-045]. Tudo parte dela.
-4. Decisão nova ganha o próximo número livre, a partir da D-094.
+4. Decisão nova ganha o próximo número livre, a partir da D-095.
 5. Se uma decisão mudar, marque a antiga como substituída e diga por qual.
 
 ## Marca
@@ -71,3 +71,4 @@ As decisões do site e do painel ficam no repositório `sua-agente-de-viagens-ap
 | D-091 | 2026-12-09 | Na criação do pacote a partir da Orinter: o término da viagem é o dia em que o voo de volta chega, mas a volta que chega até as 06:00 do dia seguinte conta o dia em que saiu; o painel guarda até 20 fotos de cada hotel, na ordem da Orinter; estrelas do hotel e bagagem dos voos vindas da Orinter ficam no pacote, mesmo o modelo de Noronha não tendo esses dados. Complementa a D-088 e a D-089. | aprovada por Lucas Venazzi |
 | D-092 | 2026-12-09 | As especialidades ficam nos quatro cartões coloridos com ícone, sem nova ideia a esperar; encerra a pendência da D-086. Linhas e bordas do site ficam em areia: o cinza neutro da D-080 vale só no painel. Templates de post e perfis do Instagram só começam depois de fechar o site. O conector é terminado e testado em produção pela conta de Lucas Venazzi, com os orçamentos de Noronha e Ushuaia, antes de ir para a Gaby; depois as duas contas operam o painel, cada uma com seu usuário e sua chave. | direção Lucas Venazzi |
 | D-093 | 2026-12-09 | O título do topo fica Pacotes de viagem feitos sob medida para você, e o texto das boas-vindas fica como está aplicado. Ordem até o lançamento: configurar a VPS, testar o conector pela conta de Lucas Venazzi, fase 4 do conector e galeria do hotel; depois as skills e a árvore de projetos da conta da Gaby no Claude e os templates de post feitos com a skill de Design; só então a validação com a Gaby. A otimização dos perfis do Instagram fica para o dia do lançamento da marca. Ajusta a D-092. | direção Lucas Venazzi |
+| D-094 | 2026-12-09 | A Gaby terá quatro skills no Claude: Gestão do App, Conteúdo Social, Design e Vendas. As quatro skills do conector da D-089 viram guias dentro de Gestão do App. A ordem é guia de tom de voz, Gestão do App, Conteúdo Social e Design com os templates de post; Vendas só é construída depois da validação com a Gaby. Projetos no Claude dela: Pacotes e site, Conteúdo e Design, com Comercial depois. Detalhes em `claude/proposta-de-skills.md`. Ajusta a D-089. | aprovada por Lucas Venazzi |

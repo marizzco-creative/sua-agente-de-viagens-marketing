@@ -1,8 +1,8 @@
-# Proposta das skills da Gaby
+# Skills da Gaby
 
 - Data: 2026-12-09
 - Fonte: conversa com Lucas Venazzi; [decisões D-068, D-070, D-089 e D-093]
-- Status: proposta, aguardando aprovação de Lucas Venazzi
+- Status: aprovada por Lucas Venazzi em 2026-12-09 [decisão D-094]
 
 ## Resumo em 5 linhas
 
