@@ -8,7 +8,7 @@
 
 1. [observado] O painel foi redesenhado e revisado tela a tela em 08/12 [decisões D-076 a D-081].
 2. [observado] A página inicial foi reordenada e a página do pacote passou ao modelo do orçamento da Orinter [decisões D-082 e D-083]. O registro está na rodada 45.
-3. [observado] Fases 1 e 2 do conector enviadas ao GitHub em 09/12. Fase 3 pronta e commitada no computador, sem envio. O bastidor mora aqui [decisão D-090].
+3. [observado] Fases 1 e 2 do conector enviadas ao GitHub em 09/12. Fase 3 enviada ao GitHub em 09/12. O bastidor mora aqui [decisão D-090].
 4. [recomendação] O título novo do topo aguarda a escolha de Lucas entre as opções abaixo.
 5. [observado] O cinza neutro da D-080 ainda não foi aplicado no site, só no painel.
 
@@ -40,7 +40,7 @@
 | Galeria de fotos do hotel | O +N fotos do mosaico ainda não abre galeria |
 | Texto das boas-vindas | Proposta nova aplicada no banco local, aguarda Lucas |
 | Neutro no site | Linhas e bordas do site ainda em areia. Aplicar a escala `--neutro-*` se Lucas quiser |
-| Git | Apps e marketing enviados ao GitHub em 09/12 pela conta `marizzco`; a fase 3 está só commitada no computador, aguardando o pedido de envio. O repositório `sua-agente-de-viagens` está arquivado no GitHub e não recebe mais envios [decisão D-069] |
+| Git | Apps e marketing enviados ao GitHub em 09/12 pela conta `marizzco`; a fase 3 também foi enviada em 09/12. O repositório `sua-agente-de-viagens` está arquivado no GitHub e não recebe mais envios [decisão D-069] |
 | Validação com a Gaby, domínio e VPS | Seguem em aberto no `plano.md` |
 
 ## Cuidados que economizam tempo
