@@ -16,7 +16,7 @@
 
 - [observado] Fase 3 pronta em 09/12: botões Criar pacote da Orinter, Guardar foto por link e Conferir pendências. Resultado em `sua-agente-de-viagens-apps/especificacoes/conector-do-app/fase-3-pacote-completo.md` e na rodada 48.
 - [observado] Noronha recriado pelo conector ficou com o mesmo texto de página do modelo [decisão D-088]. Diferenças: estrelas e bagagem a mais, fotos iguais em outra ordem e descrição das fotos genérica.
-- [recomendação] Lucas confirma três escolhas: término até 06:00 conta o dia da saída; até 20 fotos por hotel; manter estrelas e bagagem. Se aprovar, vira decisão D-091.
+- [decisão D-091] Aprovadas as três escolhas da fase 3: término até 06:00 conta o dia da saída; até 20 fotos por hotel; estrelas e bagagem da Orinter ficam no pacote.
 - [recomendação] Fase 4, nesta ordem: Ver fotos, para o Claude descrever e ordenar as do hotel; ajustar hospedagem sem reescrever a lista; atualizar pacote da Orinter; depois posts, destinos, textos do site, estatísticas e as quatro skills.
 - [observado] O conector continua entrando só por chave; o login da Gaby precisa de decisão antes da VPS.
 - [observado] Para testar: painel na 4101, `pnpm leitor` na raiz do apps e uma chave em Configurações > Chaves do conector com os botões marcados. Testes com `pnpm --filter @gaby/painel test:conector`.
@@ -26,7 +26,7 @@
 | O quê | Onde |
 |---|---|
 | Código do site e do painel | `Desktop/sua-agente-de-viagens-apps/`, com `apps/site`, `apps/painel` e `compartilhado` |
-| Decisões numeradas | `decisoes.md`, na raiz deste repositório, próxima livre D-091 |
+| Decisões numeradas | `decisoes.md`, na raiz deste repositório, próxima livre D-092 |
 | Diário da sessão | `_projeto/rodadas/2026-12-09_rodada-48.md`, neste repositório. As rodadas 1 a 43 ficam no repositório arquivado |
 | Plano e etapas | `_projeto/plano.md`, neste repositório |
 | Portas | Site 4100 e painel 4101, pelo `.claude/launch.json` da pasta `sua-agente-de-viagens`; leitor da Orinter na 4102, pelo Docker [decisão D-067] |

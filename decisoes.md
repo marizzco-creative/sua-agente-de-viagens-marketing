@@ -9,7 +9,7 @@
 1. Só entram aqui as decisões que valem hoje. As substituídas ficam no repositório arquivado.
 2. Os números D-000 são os mesmos do registro original, para dar para rastrear.
 3. A marca foi fechada com a Gaby em 2026-11-21 [decisão D-045]. Tudo parte dela.
-4. Decisão nova ganha o próximo número livre, a partir da D-091.
+4. Decisão nova ganha o próximo número livre, a partir da D-092.
 5. Se uma decisão mudar, marque a antiga como substituída e diga por qual.
 
 ## Marca
@@ -68,3 +68,4 @@ As decisões do site e do painel ficam no repositório `sua-agente-de-viagens-ap
 | D-087 | 2026-12-08 | A capa de um pacote mostra a paisagem do destino, não a hospedagem. Quando o painel não tem foto aprovada do lugar, vale foto de banco com licença livre para uso comercial, como a Unsplash, com o autor anotado. As fotos do hotel ficam na galeria. | direção Lucas Venazzi |
 | D-088 | 2026-12-08 | O tipo de viagem não aparece como etiqueta no site, nem no cartão nem na página do pacote: serve só para a busca e o filtro, para não dizer a quem a viagem se destina. O cadastro de Fernando de Noronha é o modelo aprovado de pacote vindo da Orinter. | direção Lucas Venazzi |
 | D-089 | 2026-12-08 | O app ganha um conector para o Claude da Gaby gerenciar todas as áreas, e não só pacotes. É o conector MCP oficial do Payload, instalado no próprio painel na VPS, com login pela conta dela no painel. Pacotes, posts do blog e destinos nascem Inativos e a Gaby publica no painel. Depoimentos só entram com autorização registrada. Textos do site só mudam depois que ela aprova o antes e o depois no chat. Estatísticas são só leitura. Em vídeos, só título e ordem. Pedidos de orçamento ficam fora no começo, e usuários e configurações ficam fora sempre. O conector nunca apaga, só inativa. O orçamento da Orinter entra pelo link que a Gaby recebe, não pelo PDF: o painel abre o link num navegador próprio, lê hospedagem, voos, serviço, valores e informações gerais e guarda as fotos originais do hotel. Políticas de cancelamento e dados do cliente são descartados. As skills de uso ficam no projeto da Gaby no Claude [D-068]: Painel da Gaby, Pacote da Orinter, Post do blog e Ajuste de texto do site. Ajusta a D-071. | aprovada por Lucas Venazzi |
+| D-091 | 2026-12-09 | Na criação do pacote a partir da Orinter: o término da viagem é o dia em que o voo de volta chega, mas a volta que chega até as 06:00 do dia seguinte conta o dia em que saiu; o painel guarda até 20 fotos de cada hotel, na ordem da Orinter; estrelas do hotel e bagagem dos voos vindas da Orinter ficam no pacote, mesmo o modelo de Noronha não tendo esses dados. Complementa a D-088 e a D-089. | aprovada por Lucas Venazzi |
