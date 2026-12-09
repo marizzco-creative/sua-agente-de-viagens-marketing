@@ -1,53 +1,49 @@
 # Retomada da próxima conversa
 
 - Data: 2026-12-09
-- Fonte: sessões de construção do conector com Lucas Venazzi
+- Fonte: sessão de teste do conector e da skill Gestão do App, rodada 50
 - Status: ativo, substituir a cada fim de leva
 
 ## Resumo em 5 linhas
 
-1. [observado] O painel foi redesenhado e revisado tela a tela em 08/12 [decisões D-076 a D-081].
-2. [observado] A página inicial foi reordenada e a página do pacote passou ao modelo do orçamento da Orinter [decisões D-082 e D-083]. O registro está na rodada 45.
-3. [observado] As quatro fases do conector estão prontas no computador de Lucas em 09/12; a fase 4 está na rodada 49. O bastidor mora aqui [decisão D-090].
-4. [decisão D-092] Especialidades e areia do site ficam como estão; templates e Instagram só depois do site; o conector é testado em produção pela conta de Lucas antes da Gaby.
-5. [observado] Site e painel no ar com https em suaagentedeviagens.com.br e painel.suaagentedeviagens.com.br, com a galeria e a fase 4, commit 4ebb0b5. O site segue fora das buscas até o lançamento.
+1. [observado] Site e painel no ar com https em suaagentedeviagens.com.br e painel.suaagentedeviagens.com.br/admin.
+2. [observado] O conector foi testado em produção pela conta de Lucas, com o nome Sua Agente de Viagens - MCP App Manager [decisão D-095].
+3. [observado] Guia de tom de voz pronto em `02_estrategia/tom-de-voz.md`; skill Gestão do App pronta em `claude/skills/gestao-do-app/` e instalada no Claude de Lucas.
+4. [observado] Noronha e Ushuaia do site agora são os pacotes 29 e 30, criados pelo orçamento; os antigos 21 e 22 estão Inativos.
+5. [decisão D-094] Próximas skills: Conteúdo Social, depois Design com os templates de post. Vendas só depois da validação com a Gaby.
 
-## Próxima conversa: teste do conector e início das skills
+## Próxima conversa: skills Conteúdo Social e Design
 
-- Proposta das skills em `claude/proposta-de-skills.md`: Gestão do App, Conteúdo Social, Design e Vendas, aprovada [decisão D-094]. Começar pela chave e pelo teste do conector em produção, depois o guia de tom de voz e a skill Gestão do App.
-
-- [observado] Fase 4 pronta em 09/12 no computador de Lucas: Ver fotos, Ajustar hospedagem, Mover pacote, Atualizar pacote da Orinter, Criar artigo, Propor e Aplicar texto e Ler estatísticas. Resultado em `sua-agente-de-viagens-apps/especificacoes/conector-do-app/fase-4-demais-areas.md`.
-- Passos: Lucas cria a chave dele no painel de produção e liga no Claude; testar com Noronha e Ushuaia [decisão D-093]. Em produção há um só usuário, Marizzco; a Gaby ganha o dela antes da validação [decisão D-092].
-
-- [observado] Fase 3 pronta em 09/12: botões Criar pacote da Orinter, Guardar foto por link e Conferir pendências. Resultado em `sua-agente-de-viagens-apps/especificacoes/conector-do-app/fase-3-pacote-completo.md` e na rodada 48.
-- [observado] Noronha recriado pelo conector ficou com o mesmo texto de página do modelo [decisão D-088]. Diferenças: estrelas e bagagem a mais, fotos iguais em outra ordem e descrição das fotos genérica.
-- [decisão D-091] Aprovadas as três escolhas da fase 3: término até 06:00 conta o dia da saída; até 20 fotos por hotel; estrelas e bagagem da Orinter ficam no pacote.
-- [observado] A documentação do Claude de 09/12 lista o cabeçalho Authorization entre os que todo conector pode usar, em todos os planos: a chave do painel deve funcionar no Claude da Gaby e no de Lucas sem esperar o Payload 4. Falta confirmar na prática, com a VPS no ar. [recomendação] Seguir com chave, uma por pessoa; OAuth fica para quando o Payload 4 sair estável.
-- [observado] Para testar: painel na 4101, `pnpm leitor` na raiz do apps e uma chave em Configurações > Chaves do conector com os botões marcados. Testes com `pnpm --filter @gaby/painel test:conector`.
+- Ler `claude/proposta-de-skills.md`, `02_estrategia/tom-de-voz.md` e a skill pronta `claude/skills/gestao-do-app/SKILL.md` como modelo de formato.
+- Conteúdo Social: base em `02_estrategia/arquitetura-de-marca.md`, `05_conteudo/estrategia-90-dias/` e `06_instagram/`. Não publica nem agenda [decisão D-071].
+- Design: base em `03_marca/` e `04_design-system/`. Os templates de post nascem dela [decisão D-093]; as artes saem no Claude Design.
+- [observado em 09/12] A skill vale para a conta inteira, não por projeto. O tom de voz entra dentro do zip de cada skill pelo `claude/skills/empacotar.py`; a fonte única segue em `02_estrategia/`.
+- Para instalar: `python claude/skills/empacotar.py NOME`, depois Personalizar > Skills > Adicionar > Enviar skill no Claude. Os zips ficam em `claude/skills/_zips/`, fora do Git.
 
 ## Onde está cada coisa
 
 | O quê | Onde |
 |---|---|
-| Código do site e do painel | `Desktop/sua-agente-de-viagens-apps/`, com `apps/site`, `apps/painel` e `compartilhado` |
-| Decisões numeradas | `decisoes.md`, na raiz deste repositório, próxima livre D-095 |
-| Diário da sessão | `_projeto/rodadas/2026-12-09_rodada-49.md`, neste repositório. As rodadas 1 a 43 ficam no repositório arquivado |
-| Plano e etapas | `_projeto/plano.md`, neste repositório |
-| Portas | Site 4100 e painel 4101, pelo `.claude/launch.json` da pasta `sua-agente-de-viagens`; leitor da Orinter na 4102, pelo Docker [decisão D-067] |
+| Código do site, do painel e do leitor | `Desktop/sua-agente-de-viagens-apps/`, último commit 11eaae1 |
+| Skills da Gaby | `claude/skills/`, neste repositório |
+| Decisões numeradas | `decisoes.md`, próxima livre D-096 |
+| Diário da sessão | `_projeto/rodadas/2026-12-09_rodada-50.md` |
+| Plano e etapas | `_projeto/plano.md` |
 
-## Pendências para começar
+## Pendências
 
 | Item | Situação |
 |---|---|
-| Git | Apps e marketing enviados ao GitHub em 09/12 pela conta `marizzco`; a fase 3 também foi enviada em 09/12. O repositório `sua-agente-de-viagens` está arquivado no GitHub e não recebe mais envios [decisão D-069] |
-| Ordem até o lançamento | VPS, teste do conector pela conta de Lucas, fase 4 e galeria; depois skills e projetos da Gaby e templates com a skill de Design; então validação com a Gaby. Instagram no dia do lançamento [decisão D-093] |
-| Skills da Gaby | [decisão D-094] Aprovadas em `claude/proposta-de-skills.md`. Antes falta o guia de tom de voz |
-| VPS e domínio | [observado] Site e painel no ar com https desde 09/12, código em `/opt/gaby`; entrada pela chave `~/.ssh/gaby_vps` como root. Detalhes na rodada 49 |
-| Cópia fora da VPS | Lucas pediu uma sugestão de armazenamento acessível; a recomendação é o Cloudflare R2, numa conta da Marizzco ou da Gaby |
+| Pacote 30, Ushuaia | Responder sim à atualização pelo orçamento no Claude, para trocar Aerolineas e Hospedagem e café da manhã |
+| Pacotes antigos 21 e 22 | Inativos; excluir no painel depois de alguns dias |
+| Trava de publicar | Provada no local; em produção o Claude recusou antes de chamar o painel |
+| Endereço do painel | Sem /admin mostra erro 404; recomendação de levar para o /admin |
+| Gaby | Usuário e chave dela no painel de produção antes da validação [decisão D-092] |
+| Cópia fora da VPS | Cloudflare R2 segue em aberto |
+| Git do marketing | Commit local da rodada 50; envio ao GitHub quando Lucas pedir |
 
 ## Cuidados que economizam tempo
 
-- [observado] Se uma mudança de estilo não aparece no painel ou no site, pare o servidor, apague a pasta `.next/dev` daquele app e suba de novo.
-- [observado] Depois de mudar dados direto no banco, o site mostra a versão antiga até apagar `.next/dev` e `.next/cache` do site e reiniciar.
-- [observado] Depois de mudar o leitor, remonte o contêiner com `pnpm leitor`; o painel ligado recarrega os botões novos sozinho.
-- [observado] No painel, a letra mínima é 13 e o texto digitado é 14 [decisão D-081]. Os cantos seguem 4, 8, 16 e 20, com etiquetas redondas [decisão D-080].
+- [observado] A VPS não é cópia do Git: para atualizar, envie os arquivos por `scp` com a chave `~/.ssh/gaby_vps`, guarde cópia em `/opt/gaby-copias/` e remonte o serviço com `docker compose up -d --build` em `/opt/gaby/infra`.
+- [observado] Atualizar pelo orçamento guarda nome do hotel e títulos de serviço já escritos; para trocar, peça ao Claude ou ajuste no painel.
+- [observado] No painel, a letra mínima é 13 e o texto digitado é 14 [decisão D-081]. Os cantos seguem 4, 8, 16 e 20 [decisão D-080].
