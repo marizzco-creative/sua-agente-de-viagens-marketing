@@ -24,7 +24,7 @@
 
 | O quê | Onde |
 |---|---|
-| Código do site, do painel e do leitor | `Desktop/sua-agente-de-viagens-apps/`, último commit 6746617, com o roteiro dia a dia da Orinter |
+| Código do site, do painel e do leitor | `Desktop/sua-agente-de-viagens-apps/`, último commit 88db223, com o roteiro dia a dia da Orinter em acordeão |
 | Skills da Gaby | `claude/skills/`, neste repositório |
 | Decisões numeradas | `decisoes.md`, próxima livre D-099 |
 | Diário da sessão | `_projeto/rodadas/2026-12-11_rodada-53.md` |
@@ -34,7 +34,7 @@
 
 | Item | Situação |
 |---|---|
-| Roteiro dia a dia | Pronto no computador, commit 6746617 [decisão D-098]; subir leitor, painel e site na VPS e atualizar pelo orçamento os pacotes com roteiro, como Egito e Grécia |
+| Roteiro dia a dia | Pronto no computador, em acordeão, commits 6746617 e 88db223 [decisão D-098]; subir leitor, painel e site na VPS e atualizar pelo orçamento os pacotes com roteiro, como Egito e Grécia |
 | Pacote 30, Ushuaia | Responder sim à atualização pelo orçamento no Claude, para trocar Aerolineas e Hospedagem e café da manhã |
 | Pacotes antigos 21 e 22 | Inativos; excluir no painel depois de alguns dias |
 | Trava de publicar | Provada no local; em produção o Claude recusou antes de chamar o painel |
