@@ -34,7 +34,7 @@
 
 | Item | Situação |
 |---|---|
-| Roteiro dia a dia | Pronto no computador, em acordeão, commits 6746617 e 88db223 [decisão D-098]; subir leitor, painel e site na VPS e atualizar pelo orçamento os pacotes com roteiro, como Egito e Grécia |
+| Roteiro dia a dia | No ar desde 11/12, em acordeão, versão 88db223 [decisão D-098]. Egito e Grécia não existem em produção; criar pelo Claude da Gaby se ela quiser. Os outros pacotes da Orinter só ganham roteiro quando a Gaby reenviar o link e pedir para atualizar |
 | Pacote 30, Ushuaia | Responder sim à atualização pelo orçamento no Claude, para trocar Aerolineas e Hospedagem e café da manhã |
 | Pacotes antigos 21 e 22 | Inativos; excluir no painel depois de alguns dias |
 | Trava de publicar | Provada no local; em produção o Claude recusou antes de chamar o painel |
