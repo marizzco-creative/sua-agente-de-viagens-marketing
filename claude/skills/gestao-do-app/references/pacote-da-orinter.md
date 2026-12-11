@@ -20,7 +20,7 @@ Se o pacote já existir, o botão recusa e diz o número dele. Pergunte se a Gab
 
 ## O que você escreve
 
-O painel copia da Orinter datas, voos, valores, hotel, quarto, alimentação e fotos. Você escreve só os textos:
+O painel copia da Orinter datas, voos, valores, hotel, quarto, alimentação, fotos e o roteiro dia a dia, quando o orçamento tem. O roteiro aparece no site entre os voos e o serviço; sem roteiro na Orinter, a seção não aparece. Você não reescreve o roteiro. Você escreve só os textos:
 
 | Texto | Limite | Como | Exemplo de Noronha |
 |---|---|---|---|
@@ -42,7 +42,7 @@ O tipo de viagem serve só para a busca do site e não aparece no texto. Não es
 
 Quando a Gaby mandar o mesmo orçamento de novo, com datas ou valores novos, use `atualizarPacoteDaOrinter` com o número do pacote e o link.
 
-- Muda: datas, noites, quarto, alimentação, voos, valores e o que está incluído.
+- Muda: datas, noites, quarto, alimentação, voos, roteiro dia a dia, valores e o que está incluído.
 - Fica: nome, resumo, Sobre o pacote, capa, galeria, tipo e situação.
 - Hotel trocado entra sem textos. Escreva depois com `ajustarHospedagem`.
 - Recusa link de outro orçamento e pacote feito à mão. Explique e sugira criar um pacote novo.
@@ -64,7 +64,7 @@ Quando a Gaby mandar o mesmo orçamento de novo, com datas ou valores novos, use
 
 1. A capa mostra a paisagem do destino.
 2. Datas e noites batem com o orçamento.
-3. Voos de ida e volta estão certos.
+3. Voos de ida e volta estão certos e, quando houver, o roteiro dia a dia.
 4. O que está incluso está certo.
 5. Os valores estão escondidos.
 6. O texto soa como ela.

@@ -1,7 +1,7 @@
 # Retomada da próxima conversa
 
-- Data: 2026-12-09
-- Fonte: leva 1 dos templates, rodada 52
+- Data: 2026-12-11
+- Fonte: roteiro dia a dia, rodada 53
 - Status: ativo, substituir a cada fim de leva
 
 ## Resumo em 5 linhas
@@ -24,16 +24,17 @@
 
 | O quê | Onde |
 |---|---|
-| Código do site, do painel e do leitor | `Desktop/sua-agente-de-viagens-apps/`, último commit ddc056f, com os cartões da home mais baixos |
+| Código do site, do painel e do leitor | `Desktop/sua-agente-de-viagens-apps/`, último commit 6746617, com o roteiro dia a dia da Orinter |
 | Skills da Gaby | `claude/skills/`, neste repositório |
-| Decisões numeradas | `decisoes.md`, próxima livre D-098 |
-| Diário da sessão | `_projeto/rodadas/2026-12-09_rodada-52.md` |
+| Decisões numeradas | `decisoes.md`, próxima livre D-099 |
+| Diário da sessão | `_projeto/rodadas/2026-12-11_rodada-53.md` |
 | Plano e etapas | `_projeto/plano.md` |
 
 ## Pendências
 
 | Item | Situação |
 |---|---|
+| Roteiro dia a dia | Pronto no computador, commit 6746617 [decisão D-098]; subir leitor, painel e site na VPS e atualizar pelo orçamento os pacotes com roteiro, como Egito e Grécia |
 | Pacote 30, Ushuaia | Responder sim à atualização pelo orçamento no Claude, para trocar Aerolineas e Hospedagem e café da manhã |
 | Pacotes antigos 21 e 22 | Inativos; excluir no painel depois de alguns dias |
 | Trava de publicar | Provada no local; em produção o Claude recusou antes de chamar o painel |

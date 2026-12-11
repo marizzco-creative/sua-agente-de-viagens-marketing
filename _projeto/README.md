@@ -27,5 +27,6 @@
 | `rodadas/2026-12-09_rodada-50.md` | Teste do conector em produção, guia de tom de voz e skill Gestão do App |
 | `rodadas/2026-12-09_rodada-51.md` | Skills Conteúdo Social e Design e os 10 templates propostos |
 | `rodadas/2026-12-09_rodada-52.md` | Limpeza da Magnific e leva 1 dos templates no design system |
+| `rodadas/2026-12-11_rodada-53.md` | Roteiro dia a dia de volta no pacote quando a Orinter traz |
 
 Ao criar uma rodada, acrescente uma linha nesta lista.
