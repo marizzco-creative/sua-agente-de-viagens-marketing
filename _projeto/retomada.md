@@ -1,7 +1,7 @@
 # Retomada da próxima conversa
 
-- Data: 2026-12-11
-- Fonte: roteiro dia a dia, rodada 53
+- Data: 2026-12-13
+- Fonte: fotos da página inicial no painel, rodada 54
 - Status: ativo, substituir a cada fim de leva
 
 ## Resumo em 5 linhas
@@ -24,10 +24,10 @@
 
 | O quê | Onde |
 |---|---|
-| Código do site, do painel e do leitor | `Desktop/sua-agente-de-viagens-apps/`, último commit 88db223, com o roteiro dia a dia da Orinter em acordeão |
+| Código do site, do painel e do leitor | `Desktop/sua-agente-de-viagens-apps/`, último commit 112c22f, com as fotos das boas-vindas e do fim da página inicial no painel |
 | Skills da Gaby | `claude/skills/`, neste repositório |
-| Decisões numeradas | `decisoes.md`, próxima livre D-099 |
-| Diário da sessão | `_projeto/rodadas/2026-12-11_rodada-53.md` |
+| Decisões numeradas | `decisoes.md`, próxima livre D-100 |
+| Diário da sessão | `_projeto/rodadas/2026-12-13_rodada-54.md` |
 | Plano e etapas | `_projeto/plano.md` |
 
 ## Pendências
@@ -35,6 +35,7 @@
 | Item | Situação |
 |---|---|
 | Roteiro dia a dia | No ar desde 11/12, em acordeão, versão 88db223 [decisão D-098]. Egito e Grécia não existem em produção. Em 13/12 Lucas decidiu que a Gaby cria os dois pelo Claude dela, com os links dos orçamentos 14472084 e 14472094. Os outros pacotes da Orinter só ganham roteiro quando a Gaby reenviar o link e pedir para atualizar |
+| Fotos da página inicial | Foto das boas-vindas e foto do fim da página trocam no painel, em Perfil da Gaby, aba Fotos, desde 13/12, versão 112c22f [decisão D-099]. Falta a Gaby escolher a foto editada. Vídeo da abertura e imagem de compartilhamento continuam fixos |
 | Pacote 30, Ushuaia | Responder sim à atualização pelo orçamento no Claude, para trocar Aerolineas e Hospedagem e café da manhã |
 | Pacotes antigos 21 e 22 | Inativos; excluir no painel depois de alguns dias |
 | Trava de publicar | Provada no local; em produção o Claude recusou antes de chamar o painel |
