@@ -24,7 +24,7 @@
 
 | O quê | Onde |
 |---|---|
-| Código do site, do painel e do leitor | `Desktop/sua-agente-de-viagens-apps/`, último commit 112c22f, com as fotos das boas-vindas e do fim da página inicial no painel |
+| Código do site, do painel e do leitor | `Desktop/sua-agente-de-viagens-apps/`, último commit ef14c70, igual ao GitHub e à VPS desde 14/12 |
 | Skills da Gaby | `claude/skills/`, neste repositório |
 | Decisões numeradas | `decisoes.md`, próxima livre D-100 |
 | Diário da sessão | `_projeto/rodadas/2026-12-13_rodada-54.md` |
@@ -34,6 +34,7 @@
 
 | Item | Situação |
 |---|---|
+| Ao retomar no computador | Desde 14/12 a Bruna também trabalha no projeto e sobe na VPS. Antes de mexer, buscar o GitHub. Dependências apagadas: rodar `pnpm install` no repositório do app. Docker da Gaby desligado e imagem do leitor apagada: `docker compose up -d` em `infra/` remonta o leitor e religa o banco local, que manteve os dados |
 | Roteiro dia a dia | No ar desde 11/12, em acordeão, versão 88db223 [decisão D-098]. Egito e Grécia não existem em produção. Em 13/12 Lucas decidiu que a Gaby cria os dois pelo Claude dela, com os links dos orçamentos 14472084 e 14472094. Os outros pacotes da Orinter só ganham roteiro quando a Gaby reenviar o link e pedir para atualizar |
 | Fotos da página inicial | Foto das boas-vindas e foto do fim da página trocam no painel, em Perfil da Gaby, aba Fotos, desde 13/12, versão 112c22f [decisão D-099]. Falta a Gaby escolher a foto editada. Vídeo da abertura e imagem de compartilhamento continuam fixos |
 | Pacote 30, Ushuaia | Responder sim à atualização pelo orçamento no Claude, para trocar Aerolineas e Hospedagem e café da manhã |
